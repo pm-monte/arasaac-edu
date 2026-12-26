@@ -1,12 +1,16 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """Das respostas da página para as tabelas que o jogo usa: dados/palavras.tsv e dados/objetivos.tsv.
 
-    python -I ferramentas/juntar.py <conferencia-....tsv> separoban ciencias
+    python -I ferramentas/juntar.py <conferencia-....tsv> separoban ciencias         # as respostas de quem conferiu
+    python -I ferramentas/juntar.py conferencia/ciencias_1_5.json separoban ciencias  # as propostas sem dúvida, ainda não conferidas
 """
+import datetime
+import json
 import pathlib
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent.parent
+PROPOSED = "proposta"  # em `quem`: ninguém conferiu ainda, e o jogo avisa o professor
 HEAD = "tipo\tchave\tclasse\tresposta\tquem\tdata"
 
 
@@ -28,11 +32,20 @@ def ler(text: str, pictures: set) -> tuple:
     return found["palavra"], found["objetivo"]
 
 
+def propostas(data: dict, date: str) -> tuple:
+    """(palavras, objetivos) como em ler(): as propostas sem dúvida e as palavras suspeitas de entregar a resposta."""
+    words = {(w["palavra"], w["classe"]): (str(w["proposta"]), PROPOSED, date) for w in data["palavras"] if w["proposta"] and not w["porque"]}
+    return words, {(g["objetivo"], ""): (",".join(g["suspeitas"]) or "livre", PROPOSED, date) for g in data["objetivos"]}
+
+
 def guardar(path: pathlib.Path, head: str, rows: dict) -> int:
-    """Põe `rows` {começo da linha: linha inteira} na tabela, no lugar das de mesmo começo."""
+    """Põe `rows` {começo da linha: linha inteira} na tabela, no lugar das de mesmo começo; uma proposta não tira o lugar de
+    uma resposta. Diz quantas entraram."""
     old = path.read_text(encoding="utf8").splitlines()[1:] if path.exists() else []
     size = len(next(iter(rows)).split("\t")) if rows else 0
     kept = {"\t".join(line.split("\t")[:size]): line for line in old} if size else {}
+    checked = {start for start, line in kept.items() if line.split("\t")[-2] != PROPOSED}
+    rows = {start: line for start, line in rows.items() if start not in checked or line.split("\t")[-2] != PROPOSED}
     if rows:
         path.write_text("\n".join([head, *(line for _, line in sorted({**kept, **rows}.items()))]) + "\n", encoding="utf8", newline="\n")
     return len(rows)
@@ -40,7 +53,9 @@ def guardar(path: pathlib.Path, head: str, rows: dict) -> int:
 
 def main() -> None:
     source, game, subject = sys.argv[1:4]
-    words, goals = ler(pathlib.Path(source).read_text(encoding="utf8"), {p.stem for p in (HERE / "pictogramas").glob("*.png")})
+    text = pathlib.Path(source).read_text(encoding="utf8")
+    words, goals = (propostas(json.loads(text), datetime.date.today().isoformat()) if source.endswith(".json")
+                    else ler(text, {p.stem for p in (HERE / "pictogramas").glob("*.png")}))
     a = guardar(HERE / "dados" / "palavras.tsv", "palavra\tclasse\tdisciplina\tpictograma\tquem\tdata",
                 {f"{w}\t{c}\t{subject}": f"{w}\t{c}\t{subject}\t{r}\t{who}\t{date}" for (w, c), (r, who, date) in words.items()})
     b = guardar(HERE / "dados" / "objetivos.tsv", "jogo\tobjetivo\tmodo\tpalavras\tquem\tdata",

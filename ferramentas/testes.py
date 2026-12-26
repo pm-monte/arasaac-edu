@@ -64,6 +64,24 @@ def test_juntar():
         assert table.read_text(encoding="utf8") == "h\na\tx\t1\nb\tx\t2\nc\ty\t3\n"
 
 
+def test_propostas():
+    j = module("juntar")
+    data = {"palavras": [{"palavra": "sol", "classe": "substantivo", "proposta": 4, "porque": ""},
+                         {"palavra": "luz", "classe": "substantivo", "proposta": 5, "porque": "Dúvida: mostra lâmpada"},
+                         {"palavra": "ter", "classe": "verbo", "proposta": 0, "porque": "Não ajuda"}],
+            "objetivos": [{"objetivo": "EF01", "suspeitas": ["som", "luz"]}, {"objetivo": "EF02", "suspeitas": []}]}
+    words, goals = j.propostas(data, "2026-12-26")
+    assert words == {("sol", "substantivo"): ("4", "proposta", "2026-12-26")}, "só as sem dúvida"
+    assert goals == {("EF01", ""): ("som,luz", "proposta", "2026-12-26"), ("EF02", ""): ("livre", "proposta", "2026-12-26")}
+    with tempfile.TemporaryDirectory() as folder:
+        table = pathlib.Path(folder, "t.tsv")
+        j.guardar(table, "h", {"sol\tx": "sol\tx\t-\tAna\t2026-12-20"})
+        j.guardar(table, "h", {"sol\tx": "sol\tx\t4\tproposta\t2026-12-26", "mar\tx": "mar\tx\t5\tproposta\t2026-12-26"})
+        assert "sol\tx\t-\tAna" in table.read_text(encoding="utf8"), "a proposta não passa por cima de quem conferiu"
+        j.guardar(table, "h", {"mar\tx": "mar\tx\t-\tAna\t2026-12-27"})
+        assert "proposta" not in table.read_text(encoding="utf8"), "quem conferiu vale mais que a proposta"
+
+
 def test_conferencias():
     """Cada palavra tem uma proposta possível ou o motivo de não ter, e a página leva os mesmos dados."""
     for path in (HERE.parent / "conferencia").glob("*.json"):

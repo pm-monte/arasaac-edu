@@ -21,7 +21,8 @@ A conferência é para quem trabalha com CAA (professor de AEE, fonoaudiólogo).
 3. GUARDAR ARQUIVO baixa as respostas; ABRIR ARQUIVO as leva a outro computador.
 4. `python -I ferramentas/juntar.py <o arquivo> separoban ciencias` as põe em `dados/palavras.tsv` e `dados/objetivos.tsv`.
 
-As propostas são de Claude, que olhou cada imagem. **Só vale o que uma pessoa conferiu.**
+As propostas são de Claude, que olhou cada imagem; não é especialista em CAA. As sem dúvida já estão em `dados/palavras.tsv`, com
+`proposta` na coluna `quem`: **ninguém as conferiu ainda**, e o jogo avisa o professor. A resposta de quem confere toma o lugar delas.
 
 **Uso comercial não é permitido.** O que for feito a partir destas imagens leva o mesmo crédito e a mesma licença. O texto da
 licença está em `LICENSE`; os termos do ARASAAC, em https://arasaac.org/terms-of-use.
