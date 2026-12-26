@@ -2,6 +2,7 @@
 """python -I ferramentas/testes.py"""
 import importlib.util
 import pathlib
+import tempfile
 
 HERE = pathlib.Path(__file__).resolve().parent
 
@@ -31,6 +32,28 @@ def test_palavras():
              ["sala", "NOUN", "sala", False], ["de", "ADP", "de", False], ["aula", "NOUN", "aula", False], ["seca", "ADJ", "seco", False]]
     assert list(p.do_texto(words, cat)) == [("sala de aula", "expressão", [8]), ("roupa", "substantivo", []), ("secar", "verbo", [4]),
                                             ("seco", "adjetivo", [5])]
+
+
+def test_juntar():
+    j = module("juntar")
+    line = "palavra\t%s\t%s\t%s\tJosé\t2026-12-%s\n"
+    good = j.HEAD + "\n" + line % ("seca", "verbo", "4", "26") + line % ("seca", "adjetivo", "5", "26") + line % ("água", "substantivo", "5", "26")
+    good += line % ("água", "substantivo", "-", "27") + line % ("água", "substantivo", "4", "25") + "objetivo\tEF01\t\tlivre\tJosé\t2026-12-26\n"
+    words, goals = j.ler(good, {"4", "5"})
+    assert len(words) == 3 and words["água", "substantivo"][0] == "-", "a resposta mais nova vale"
+    assert goals == {("EF01", ""): ("livre", "José", "2026-12-26")}
+    for bad, number in ((line % ("sol", "substantivo", "9", "26"), "linha 8"), ("palavra\tsol\tsubs", "linha 8")):
+        try:
+            j.ler(good + bad, {"4", "5"})
+        except ValueError as error:
+            assert number in str(error), error
+        else:
+            raise AssertionError("aceitou um arquivo ruim")
+    with tempfile.TemporaryDirectory() as folder:
+        table = pathlib.Path(folder, "t.tsv")
+        j.guardar(table, "h", {"a\tx": "a\tx\t1", "b\tx": "b\tx\t1"})
+        j.guardar(table, "h", {"b\tx": "b\tx\t2", "c\ty": "c\ty\t3"})
+        assert table.read_text(encoding="utf8") == "h\na\tx\t1\nb\tx\t2\nc\ty\t3\n"
 
 
 if __name__ == "__main__":

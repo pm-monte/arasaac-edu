@@ -109,7 +109,8 @@ def main() -> None:
     for code, pack in packs.items():
         rules = {a["id"]: {w for k in ("name", "rule") for w, _, p in do_texto(words[a[k]], cat) if p} for a in pack["areas"]}
         suspects = collections.Counter(w for card in pack["cards"] for k in ("name", "text") if card.get(k)
-                                       for w, _, p in do_texto(words[card[k]], cat) if p and w in rules[card["area"]])
+                                       for w, c, p in do_texto(words[card[k]], cat)
+                                       if p and c in ("substantivo", "adjetivo") and w in rules[card["area"]])
         goals.append({"objetivo": code, "titulo": pack["title"], "instrucao": pack["instruction"],
                       "areas": [a["name"] for a in pack["areas"]], "suspeitas": [w for w, _ in suspects.most_common()]})
     order = sorted(found.values(), key=lambda e: (e["grupo"], -e["usos"], e["palavra"]))

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conferência dos pictogramas</title>
+<style>
+:root { --fundo: #F3EAD8; --papel: #FFFDF7; --texto: #1F2A44; --acento: #4F6D8A; --linha: #8A6B2C; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 20px/1.45 Andika, "Atkinson Hyperlegible", "Segoe UI", sans-serif; }
+main { max-width: 1000px; margin: 0 auto; padding: 16px; }
+h1 { font-size: 24px; margin: 0 0 8px; }
+button, input, .arquivo { font: inherit; color: var(--texto); background: var(--papel); border: 3px solid var(--linha); border-radius: 12px; padding: 10px 18px; min-height: 52px; }
+button, .arquivo { cursor: pointer; }
+button:focus-visible, input:focus-visible, .arquivo:focus-within { outline: 4px solid var(--acento); outline-offset: 2px; }
+.forte { background: var(--acento); border-color: var(--acento); color: #fff; }
+.linha { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 14px 0; }
+.cartao { background: var(--papel); border-radius: 16px; padding: 20px; }
+.palavra { font-size: 40px; font-weight: bold; }
+.classe { font-size: 18px; }
+.frases { margin: 8px 0 0; padding-left: 24px; }
+.proposta { width: 260px; height: 260px; background: #fff; border: 4px solid var(--linha); border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px; }
+.proposta img { width: 100%; height: 100%; object-fit: contain; }
+.escolhida { border-color: var(--acento); border-width: 7px; }
+.dupla { display: flex; flex-wrap: wrap; gap: 24px; }
+.dupla > div:last-child { flex: 1 1 320px; }
+.outras { display: flex; flex-wrap: wrap; gap: 10px; }
+.outras button { padding: 4px; width: 122px; height: 122px; background: #fff; }
+.outras img { width: 100%; height: 100%; object-fit: contain; }
+.barra { height: 12px; background: var(--papel); border-radius: 6px; overflow: hidden; }
+.barra div { height: 100%; background: var(--acento); }
+.nota { font-size: 18px; }
+footer { font-size: 18px; padding: 24px 0; }
+label.item { display: flex; gap: 12px; align-items: center; padding: 6px 0; }
+label.item input { width: 28px; height: 28px; min-height: 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="titulo"></h1>
+  <div class="barra" aria-hidden="true"><div id="cheio"></div></div>
+  <p id="conta" class="nota" role="status"></p>
+  <div id="lugar"></div>
+  <div class="linha">
+    <button id="voltar">VOLTAR</button>
+    <button id="pular">PULAR</button>
+    <button id="falta">IR PARA A PRÓXIMA QUE FALTA</button>
+  </div>
+  <div class="linha">
+    <label>Seu nome: <input id="quem" size="16" autocomplete="off"></label>
+    <button id="guardar">GUARDAR ARQUIVO</button>
+    <label class="arquivo">ABRIR ARQUIVO <input id="abrir" type="file" accept=".tsv" hidden></label>
+  </div>
+  <p id="aviso" class="nota" role="status"></p>
+  <footer>
+    As respostas ficam guardadas neste navegador a cada toque. Para levar a outro computador, ou para entregar, use GUARDAR ARQUIVO.<br>
+    Teclas: 1 certa · 2 nenhuma · Backspace volta · seta para a direita pula.<br>
+    Autor dos pictogramas: Sergio Palao. Origem: ARASAAC (http://www.arasaac.org). Licença: CC (BY-NC-SA). Proprietário: Governo de Aragão (Espanha).
+  </footer>
+</main>
+<script>
+const NOME = "@NOME@", DADOS = @DADOS@;
+const PARTE = 100, FOTO = n => `../pictogramas/${n}.png`, $ = id => document.getElementById(id);
+const ITENS = [
+  ...DADOS.palavras.map(p => ({ ...p, tipo: "palavra", chave: p.palavra })),
+  ...DADOS.objetivos.map(o => ({ ...o, tipo: "objetivo", chave: o.objetivo, classe: "" })),
+];
+const chaveDe = i => [i.tipo, i.chave, i.classe].join("|");
+let respostas = JSON.parse(localStorage.getItem(NOME) || "{}");
+let onde = 0;
+$("quem").value = localStorage.getItem("quem") || "";
+$("quem").onchange = () => localStorage.setItem("quem", limpo($("quem").value));
+
+const limpo = t => t.replace(/[\t\r\n]+/g, " ").trim();
+const agora = () => new Date().toISOString().slice(0, 19);
+const el = (tag, props = {}, ...dentro) => { const e = Object.assign(document.createElement(tag), props); e.append(...dentro); return e; };
+
+function responder(item, resposta, segue = true) {
+  respostas[chaveDe(item)] = { resposta: String(resposta), quem: limpo($("quem").value), data: agora() };
+  localStorage.setItem(NOME, JSON.stringify(respostas));
+  if (segue) onde = Math.min(onde + 1, ITENS.length - 1);
+  mostrar();
+}
+
+function mostrarPalavra(item) {
+  const dada = respostas[chaveDe(item)]?.resposta;
+  const vista = dada && dada !== "-" ? Number(dada) : dada === "-" ? 0 : item.proposta;
+  const quadro = el("div", { className: "proposta" + (dada ? " escolhida" : "") });
+  quadro.append(vista ? el("img", { src: FOTO(vista), alt: `pictograma ${vista}` }) : dada ? "sem imagem: só a palavra escrita" : "nenhuma proposta");
+  const frases = el("ul", { className: "frases" }, ...item.frases.map(f => el("li", { textContent: f })));
+  const botoes = el("div", { className: "linha" });
+  if (item.proposta) botoes.append(el("button", { className: "forte", textContent: "CERTA", onclick: () => responder(item, item.proposta) }));
+  botoes.append(el("button", { className: item.proposta ? "" : "forte", textContent: "NENHUMA", onclick: () => responder(item, "-") }));
+  const outras = item.candidatos.filter(c => c !== item.proposta);
+  const cartao = el("div", { className: "cartao" },
+    el("div", {}, el("span", { className: "palavra", textContent: item.palavra }), " ", el("span", { className: "classe", textContent: `${item.classe} · aparece ${item.usos} vez${item.usos > 1 ? "es" : ""}` })),
+    el("div", { className: "dupla" }, quadro, el("div", {}, frases,
+      item.porque ? el("p", { className: "nota", textContent: "Claude: " + item.porque }) : "", botoes)));
+  if (outras.length) cartao.append(el("p", { textContent: "OUTRA: toque na imagem melhor" }),
+    el("div", { className: "outras" }, ...outras.map(c => el("button", { title: `pictograma ${c}`, onclick: () => responder(item, c) },
+      el("img", { src: FOTO(c), alt: `pictograma ${c}`, loading: "lazy" })))));
+  return cartao;
+}
+
+function mostrarObjetivo(item) {
+  const dada = respostas[chaveDe(item)]?.resposta;
+  const marcadas = new Set((dada && !["livre", "desligada"].includes(dada) ? dada.split(",") : dada ? [] : item.suspeitas));
+  const caixas = item.suspeitas.map(s => el("label", { className: "item" }, el("input", { type: "checkbox", value: s, checked: marcadas.has(s) }), s));
+  const mais = el("input", { size: 30, placeholder: "outras, com vírgulas", value: [...marcadas].filter(m => !item.suspeitas.includes(m)).join(", ") });
+  const juntar = () => [...caixas.map(c => c.firstChild).filter(c => c.checked).map(c => c.value),
+    ...mais.value.split(",").map(m => limpo(m).toLowerCase()).filter(Boolean)].join(",") || "livre";
+  return el("div", { className: "cartao" },
+    el("div", { className: "palavra", textContent: item.titulo }),
+    el("p", { textContent: item.instrucao }),
+    el("p", { className: "nota", textContent: "Respostas possíveis: " + item.areas.join(" · ") }),
+    el("p", { textContent: "Nos cartões deste objetivo, a imagem de quais palavras entrega a resposta? Elas ficam fechadas até o aluno pedir." }),
+    ...caixas, el("div", { className: "linha" }, mais),
+    el("div", { className: "linha" },
+      el("button", { className: "forte", textContent: "PRONTO", onclick: () => responder(item, juntar()) }),
+      el("button", { textContent: "SEM TRADUÇÃO AQUI", onclick: () => responder(item, "desligada") })),
+    dada ? el("p", { className: "nota", textContent: "Resposta guardada: " + dada }) : "");
+}
+
+function mostrar() {
+  const item = ITENS[onde], feitas = ITENS.filter(i => respostas[chaveDe(i)]).length;
+  const parte = Math.floor(onde / PARTE), fim = Math.min((parte + 1) * PARTE, ITENS.length);
+  const naParte = ITENS.slice(parte * PARTE, fim), feitasAqui = naParte.filter(i => respostas[chaveDe(i)]).length;
+  $("titulo").textContent = `@TITULO@: parte ${parte + 1} de ${Math.ceil(ITENS.length / PARTE)}`;
+  $("cheio").style.width = 100 * feitasAqui / naParte.length + "%";
+  $("conta").textContent = `Número ${onde + 1} de ${ITENS.length}. Nesta parte, ${feitasAqui} de ${naParte.length} respondidas. No total, ${feitas}.`;
+  $("lugar").replaceChildren(item.tipo === "palavra" ? mostrarPalavra(item) : mostrarObjetivo(item));
+}
+
+const ir = n => { onde = Math.max(0, Math.min(n, ITENS.length - 1)); mostrar(); };
+function falta() { const n = ITENS.findIndex(i => !respostas[chaveDe(i)]); if (n >= 0) ir(n); else $("aviso").textContent = "Tudo respondido!"; }
+$("voltar").onclick = () => ir(onde - 1);
+$("pular").onclick = () => ir(onde + 1);
+$("falta").onclick = falta;
+
+$("guardar").onclick = () => {
+  const linhas = ITENS.filter(i => respostas[chaveDe(i)]).map(i => { const r = respostas[chaveDe(i)]; return [i.tipo, i.chave, i.classe, r.resposta, r.quem, r.data].join("\t"); });
+  const a = el("a", { href: URL.createObjectURL(new Blob([["tipo", "chave", "classe", "resposta", "quem", "data"].join("\t") + "\n" + linhas.join("\n") + "\n"], { type: "text/tab-separated-values" })), download: `conferencia-${NOME}.tsv` });
+  a.click();
+  $("aviso").textContent = `Arquivo com ${linhas.length} respostas.`;
+};
+$("abrir").onchange = async e => {
+  const texto = await e.target.files[0].text(), sabidas = new Set(ITENS.map(chaveDe));
+  let novas = 0;
+  for (const linha of texto.split(/\r?\n/).slice(1)) {
+    const [tipo, chave, classe, resposta, quem, data] = linha.split("\t"), k = [tipo, chave, classe].join("|");
+    if (data && sabidas.has(k) && !(respostas[k]?.data > data)) { respostas[k] = { resposta, quem, data }; novas++; }
+  }
+  localStorage.setItem(NOME, JSON.stringify(respostas));
+  $("aviso").textContent = `${novas} respostas trazidas do arquivo.`;
+  e.target.value = "";
+  falta(); mostrar();
+};
+document.onkeydown = e => {
+  if (e.target.tagName === "INPUT" || e.ctrlKey || e.metaKey || e.altKey) return;
+  const item = ITENS[onde];
+  if (e.key === "1" && item.tipo === "palavra" && item.proposta) responder(item, item.proposta);
+  else if (e.key === "2" && item.tipo === "palavra") responder(item, "-");
+  else if (e.key === "Backspace") { e.preventDefault(); ir(onde - 1); }
+  else if (e.key === "ArrowRight") ir(onde + 1);
+};
+const primeira = ITENS.findIndex(i => !respostas[chaveDe(i)]);
+ir(primeira < 0 ? 0 : primeira);
+</script>
+</body>
+</html>

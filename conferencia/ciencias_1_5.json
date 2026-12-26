@@ -16725,10 +16725,7 @@
     "macio",
     "duro"
    ],
-   "suspeitas": [
-    "ver",
-    "não"
-   ]
+   "suspeitas": []
   },
   {
    "objetivo": "EF01CI01_3",
@@ -16827,9 +16824,7 @@
     "barulhento"
    ],
    "suspeitas": [
-    "som",
-    "só",
-    "fazer"
+    "som"
    ]
   },
   {
@@ -16874,9 +16869,7 @@
     "verdade",
     "não é verdade"
    ],
-   "suspeitas": [
-    "não"
-   ]
+   "suspeitas": []
   },
   {
    "objetivo": "EF04CI01_2",
@@ -16935,9 +16928,7 @@
     "interfere",
     "não interfere"
    ],
-   "suspeitas": [
-    "fazer"
-   ]
+   "suspeitas": []
   }
  ]
 }
