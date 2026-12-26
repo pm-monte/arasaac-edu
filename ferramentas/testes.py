@@ -1,9 +1,12 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-"""python -I ferramentas/testes.py"""
+"""python ferramentas/testes.py (precisa de Pillow)"""
 import importlib.util
 import json
 import pathlib
 import tempfile
+import zipfile
+
+from PIL import Image
 
 HERE = pathlib.Path(__file__).resolve().parent
 
@@ -71,7 +74,8 @@ def test_propostas():
                          {"palavra": "ter", "classe": "verbo", "proposta": 0, "porque": "Não ajuda"}],
             "objetivos": [{"objetivo": "EF01", "suspeitas": ["som", "luz"]}, {"objetivo": "EF02", "suspeitas": []}]}
     words, goals = j.propostas(data, "2026-12-26")
-    assert words == {("sol", "substantivo"): ("4", "proposta", "2026-12-26")}, "só as sem dúvida"
+    assert words == {("sol", "substantivo"): ("4", "proposta", "2026-12-26"), ("luz", "substantivo"): ("-", "proposta", "2026-12-26"),
+                     ("ter", "verbo"): ("-", "proposta", "2026-12-26")}, "com dúvida ou sem imagem boa: só escrita, e o jogo não procura noutra classe"
     assert goals == {("EF01", ""): ("som,luz", "proposta", "2026-12-26"), ("EF02", ""): ("livre", "proposta", "2026-12-26")}
     with tempfile.TemporaryDirectory() as folder:
         table = pathlib.Path(folder, "t.tsv")
@@ -90,6 +94,30 @@ def test_conferencias():
             assert word["proposta"] in word["candidatos"] if word["proposta"] else word["porque"], (path.name, word["palavra"])
         page = path.with_suffix(".html").read_text(encoding="utf8")
         assert json.dumps(data, ensure_ascii=False).replace("</", "<\\/") in page, f"{path.name}: a página é antiga"
+
+
+def test_empacotar():
+    e = module("empacotar")
+    with tempfile.TemporaryDirectory() as folder:
+        root = pathlib.Path(folder)
+        for name in ("dados", "pictogramas"):
+            (root / name).mkdir()
+        (root / "dados/palavras.tsv").write_text("palavra\tclasse\tdisciplina\tpictograma\tquem\tdata\nsol\tsubstantivo\t\t4\tproposta\tx\n"
+                                                 "mar\tsubstantivo\t\t5\tAna\tx\nter\tverbo\t\t-\tproposta\tx\n", encoding="utf8")
+        (root / "dados/frases.tsv").write_text("texto\ttrechos\nO sol.\tO sol.=7\n", encoding="utf8")
+        for name in ("formas", "objetivos"):
+            (root / f"dados/{name}.tsv").write_text("cabeça\n", encoding="utf8")
+        (root / "LICENSE").write_text("licença", encoding="utf8")
+        for number in (4, 5, 6, 7):
+            Image.new("RGBA", (500, 500), "red").save(root / f"pictogramas/{number}.png")
+        out = e.empacotar(root)
+        with zipfile.ZipFile(out) as made:
+            names = set(made.namelist())
+            assert {n for n in names if n.startswith("img/")} == {"img/4.png", "img/5.png", "img/7.png"}
+            assert {"versao.json", "palavras.tsv", "frases.tsv", "formas.tsv", "objetivos.tsv", "LICENSE", "CREDITO.txt"} <= names
+            assert Image.open(made.open("img/4.png")).size == (300, 300)
+            said = json.loads(made.read("versao.json"))
+            assert (said["palavras"], said["imagens"], said["por_conferir"]) == (2, 3, 1), said
 
 
 if __name__ == "__main__":

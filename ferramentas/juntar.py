@@ -33,8 +33,10 @@ def ler(text: str, pictures: set) -> tuple:
 
 
 def propostas(data: dict, date: str) -> tuple:
-    """(palavras, objetivos) como em ler(): as propostas sem dúvida e as palavras suspeitas de entregar a resposta."""
-    words = {(w["palavra"], w["classe"]): (str(w["proposta"]), PROPOSED, date) for w in data["palavras"] if w["proposta"] and not w["porque"]}
+    """(palavras, objetivos) como em ler(): as propostas, "-" onde há dúvida ou nenhuma serve, e as
+    palavras suspeitas de entregar a resposta."""
+    words = {(w["palavra"], w["classe"]): (str(w["proposta"]) if w["proposta"] and not w["porque"] else "-", PROPOSED, date)
+             for w in data["palavras"]}
     return words, {(g["objetivo"], ""): (",".join(g["suspeitas"]) or "livre", PROPOSED, date) for g in data["objetivos"]}
 
 
