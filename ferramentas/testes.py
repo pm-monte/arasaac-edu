@@ -98,6 +98,19 @@ def test_conferencias():
         assert json.dumps(data, ensure_ascii=False).replace("</", "<\\/") in page, f"{path.name}: a página é antiga"
 
 
+def test_frases():
+    """Cada frase é a soma dos seus trechos, e cada imagem existe e serve para crianças."""
+    root = HERE.parent
+    marked = {p["_id"] for p in json.loads((root / "dados/br.json").read_text(encoding="utf8")) if p["sex"] or p["violence"]}
+    rows = [line.split("\t") for line in (root / "dados/frases.tsv").read_text(encoding="utf8").splitlines()[1:]]
+    assert len({text for text, _ in rows}) == len(rows)
+    for text, pieces in rows:
+        cut = [piece.rsplit("=", 1) for piece in pieces.split("|")]
+        assert " ".join(word for word, _ in cut) == text, text
+        for _, number in cut:
+            assert number == "0" or (root / f"pictogramas/{number}.png").exists() and int(number) not in marked, (text, number)
+
+
 def test_empacotar():
     e = module("empacotar")
     with tempfile.TemporaryDirectory() as folder:
@@ -119,7 +132,7 @@ def test_empacotar():
             assert {"versao.json", "palavras.tsv", "frases.tsv", "formas.tsv", "objetivos.tsv", "LICENSE", "CREDITO.txt"} <= names
             assert Image.open(made.open("img/4.png")).size == (300, 300)
             said = json.loads(made.read("versao.json"))
-            assert (said["palavras"], said["imagens"], said["por_conferir"]) == (2, 3, 1), said
+            assert (said["palavras"], said["imagens"], said["por_conferir"]) == (2, 3, 2), said  # sol e a frase
 
 
 if __name__ == "__main__":

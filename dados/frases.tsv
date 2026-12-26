@@ -1,1 +1,73 @@
 texto	trechos
+O gato dorme.	O=0|gato=7114|dorme.=6479
+A menina lê.	A=0|menina=27509|lê.=7141
+O menino corre.	O=0|menino=7176|corre.=6465
+O bebê chora.	O=0|bebê=2275|chora.=7147
+O pássaro voa.	O=0|pássaro=2490|voa.=6246
+O peixe nada.	O=0|peixe=2520|nada.=6568
+O cavalo corre.	O=0|cavalo=2294|corre.=6465
+A vovó canta.	A=0|vovó=23710|canta.=6960
+A professora escreve.	A=0|professora=2456|escreve.=2380
+O papai ri.	O=0|papai=31146|ri.=13354
+O pato nada.	O=0|pato=2563|nada.=6568
+A mamãe dança.	A=0|mamãe=2458|dança.=6052
+A menina come a maçã.	A=0|menina=32845|come=6456|a=0|maçã.=2462
+O menino bebe o leite.	O=0|menino=32841|bebe=6061|o=0|leite.=2445
+O gato bebe a água.	O=0|gato=7114|bebe=6061|a=0|água.=2248
+A vovó lê o livro.	A=0|vovó=23710|lê=7141|o=0|livro.=2450
+O menino chuta a bola.	O=0|menino=32840|chuta=5961|a=0|bola.=2269
+O macaco come a banana.	O=0|macaco=2477|come=6456|a=0|banana.=2530
+O papai abre a porta.	O=0|papai=31146|abre=6875|a=0|porta.=3244
+A mamãe lava o prato.	A=0|mamãe=2458|lava=8617|o=0|prato.=2532
+O coelho come a cenoura.	O=0|coelho=2351|come=6456|a=0|cenoura.=2619
+O vovô lê o jornal.	O=0|vovô=23718|lê=7141|o=0|jornal.=2845
+A mamãe compra o pão.	A=0|mamãe=2458|compra=8986|o=0|pão.=2494
+O rato come o queijo.	O=0|rato=2546|come=6456|o=0|queijo.=2541
+O peixe nada no rio.	O=0|peixe=2520|nada=6568|no=0|rio.=2811
+O gato dorme na cama.	O=0|gato=7114|dorme=6479|na=0|cama.=2304
+O menino brinca na praia.	O=0|menino=7176|brinca=23392|na=0|praia.=2826
+A menina lê na escola.	A=0|menina=32844|lê=7141|na=0|escola.=3082
+O pássaro canta na árvore.	O=0|pássaro=2490|canta=37413|na=0|árvore.=3057
+A vovó dorme no sofá.	A=0|vovó=23710|dorme=6479|no=0|sofá.=2571
+O papai come na cozinha.	O=0|papai=31146|come=6456|na=0|cozinha.=33070
+O pato nada no lago.	O=0|pato=2563|nada=6568|no=0|lago.=6022
+O vovô canta no carro.	O=0|vovô=23718|canta=6960|no=0|carro.=2339
+A professora escreve no quadro.	A=0|professora=2456|escreve=2380|no=0|quadro.=2526
+O bebê dorme no berço.	O=0|bebê=2275|dorme=6479|no=0|berço.=5980
+O cavalo corre na fazenda.	O=0|cavalo=2294|corre=6465|na=0|fazenda.=3337
+O gato preto dorme.	O=0|gato=9881|preto=2886|dorme.=6479
+O gato preto bebe o leite.	O=0|gato=9881|preto=2886|bebe=6061|o=0|leite.=2445
+A menina come a maçã vermelha.	A=0|menina=27509|come=6456|a=0|maçã=2462|vermelha.=2808
+O vovô lê o livro pequeno.	O=0|vovô=23718|lê=7141|o=0|livro=2450|pequeno.=4716
+O menino come a banana amarela.	O=0|menino=32841|come=6456|a=0|banana=2530|amarela.=2648
+O pato amarelo nada.	O=0|pato=2563|amarelo=2648|nada.=6568
+O sapo verde canta.	O=0|sapo=2543|verde=4887|canta.=6960
+O cavalo marrom corre.	O=0|cavalo=2294|marrom=2923|corre.=6465
+O elefante grande bebe a água.	O=0|elefante=2372|grande=4658|bebe=6061|a=0|água.=2248
+O rato pequeno come o queijo.	O=0|rato=2546|pequeno=4716|come=6456|o=0|queijo.=2541
+O urso marrom come o peixe.	O=0|urso=2488|marrom=2923|come=6456|o=0|peixe.=2520
+O bebê dorme na cama pequena.	O=0|bebê=2275|dorme=6479|na=0|cama=2304|pequena.=4716
+A vovó come o bolo na cozinha.	A=0|vovó=23710|come=6456|o=0|bolo=2579|na=0|cozinha.=33070
+O menino lê o livro na cama.	O=0|menino=32840|lê=7141|o=0|livro=2450|na=0|cama.=2304
+A menina chuta a bola na praia.	A=0|menina=32845|chuta=5961|a=0|bola=2269|na=0|praia.=2826
+O gato bebe o leite no prato.	O=0|gato=7114|bebe=6061|o=0|leite=2445|no=0|prato.=2532
+A mamãe compra a maçã no mercado.	A=0|mamãe=2458|compra=8986|a=0|maçã=2462|no=0|mercado.=3389
+O vovô lê o jornal no sofá.	O=0|vovô=23718|lê=7141|o=0|jornal=2845|no=0|sofá.=2571
+A professora lê o livro na escola.	A=0|professora=2456|lê=7141|o=0|livro=2450|na=0|escola.=3082
+O cachorro come o osso no jardim.	O=0|cachorro=7202|come=6456|o=0|osso=6528|no=0|jardim.=30608
+O macaco come a banana na árvore.	O=0|macaco=2477|come=6456|a=0|banana=2530|na=0|árvore.=3057
+O pato bebe a água no lago.	O=0|pato=2563|bebe=6061|a=0|água=2248|no=0|lago.=6022
+O papai corta o pão na cozinha.	O=0|papai=31146|corta=5975|o=0|pão=2494|na=0|cozinha.=33070
+A mamãe lava o prato na pia.	A=0|mamãe=2458|lava=8617|o=0|prato=2532|na=0|pia.=2399
+O pato nada no rio grande.	O=0|pato=2563|nada=6568|no=0|rio=2811|grande.=4658
+O gato come o bolo na mesa.	O=0|gato=7114|come=6456|o=0|bolo=2579|na=0|mesa.=3129
+O rato bebe o leite no prato.	O=0|rato=2546|bebe=6061|o=0|leite=2445|no=0|prato.=2532
+A foca come o peixe na praia.	A=0|foca=2397|come=6456|o=0|peixe=2520|na=0|praia.=2826
+O menino chuta a bola no jardim.	O=0|menino=7176|chuta=5961|a=0|bola=2269|no=0|jardim.=30608
+A menina come a banana na cama.	A=0|menina=32844|come=6456|a=0|banana=2530|na=0|cama.=2304
+O bebê bebe o leite no berço.	O=0|bebê=2275|bebe=6061|o=0|leite=2445|no=0|berço.=5980
+O vovô lê o livro no sofá.	O=0|vovô=23718|lê=7141|o=0|livro=2450|no=0|sofá.=2571
+O cavalo bebe a água no rio.	O=0|cavalo=2294|bebe=6061|a=0|água=2248|no=0|rio.=2811
+A mamãe corta o pão na pia.	A=0|mamãe=2458|corta=5975|o=0|pão=2494|na=0|pia.=2399
+O papai compra a mala no mercado.	O=0|papai=31146|compra=8986|a=0|mala=2931|no=0|mercado.=3389
+O macaco come o milho na árvore.	O=0|macaco=2477|come=6456|o=0|milho=7150|na=0|árvore.=3057

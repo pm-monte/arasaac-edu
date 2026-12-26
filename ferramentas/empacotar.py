@@ -25,8 +25,8 @@ def empacotar(root: pathlib.Path) -> pathlib.Path:
     tables = {name: (root / "dados" / f"{name}.tsv").read_text(encoding="utf8") for name in TABLES}
     rows = [line.split("\t") for line in tables["palavras"].splitlines()[1:]]
     shown = {row[3] for row in rows if row[3] != "-"} | set(re.findall(r"=(\d+)", tables["frases"]))
-    about = {"versao": datetime.date.today().isoformat(), "palavras": sum(row[3] != "-" for row in rows), "imagens": len(shown),
-             "por_conferir": sum(row[3] != "-" and row[4] == "proposta" for row in rows)}
+    about = {"versao": datetime.datetime.now().isoformat(timespec="minutes"), "palavras": sum(row[3] != "-" for row in rows), "imagens": len(shown),
+             "por_conferir": sum(row[3] != "-" and row[4] == "proposta" for row in rows) + len(tables["frases"].splitlines()) - 1}  # nenhuma frase foi conferida ainda
     out = root / "pacote" / "pictogramas.zip"
     out.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as made:
