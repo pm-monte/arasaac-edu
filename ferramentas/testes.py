@@ -28,9 +28,16 @@ def test_palavras():
     assert p.candidatos("pães", "pães", "substantivo", cat) == [3], "o plural acha o singular"
     cat2 = p.catalogo([entry(1, 2, "plásticos"), entry(2, 4, "limpo")])
     assert p.candidatos("plástico", "plástico", "substantivo", cat2) == [1] and p.candidatos("limpa", "limpa", "adjetivo", cat2) == [2]
+    cat3 = p.catalogo([entry(1, 2, "tigre"), entry(2, 4, "molhado"), entry(3, 2, "molhado"), entry(4, 3, "tomar"), entry(5, 2, "tomada")])
+    assert p.acertada("tigre", "verbo", "tigre", cat3, {}) == ("tigre", "substantivo", [1])
+    assert p.acertada("tigre", "adjetivo", "tigrar", cat3, {}) == ("tigre", "substantivo", [1]), "vale a palavra escrita"
+    assert p.acertada("molhado", "verbo", "molhado", cat3, {}) == ("molhado", "adjetivo", [2])
+    assert p.acertada("molhada", "verbo", "molhada", cat3, {}) == ("molhado", "adjetivo", [2])
+    assert p.acertada("tomada", "verbo", "tomar", cat3, {}) == ("tomar", "verbo", [4])
+    assert p.acertada("tomada", "verbo", "tomar", cat3, p.formas()) == ("tomada", "substantivo", [5])
     words = [["A", "DET", "a", False], ["roupa", "NOUN", "roupa", False], ["seca", "VERB", "secar", False], ["na", "ADP", "na", False],
              ["sala", "NOUN", "sala", False], ["de", "ADP", "de", False], ["aula", "NOUN", "aula", False], ["seca", "ADJ", "seco", False]]
-    assert list(p.do_texto(words, cat)) == [("sala de aula", "expressão", [8]), ("roupa", "substantivo", []), ("secar", "verbo", [4]),
+    assert list(p.do_texto(words, cat, {("roupa", "substantivo"): ("-", "-")})) == [("sala de aula", "expressão", [8]), ("-", "-", []), ("secar", "verbo", [4]),
                                             ("seco", "adjetivo", [5])]
 
 

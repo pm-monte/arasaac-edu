@@ -15,7 +15,7 @@
     2248,
     6889
    ],
-   "proposta": 0,
+   "proposta": 32464,
    "porque": ""
   },
   {
@@ -35,8 +35,8 @@
     34341,
     39149
    ],
-   "proposta": 0,
-   "porque": ""
+   "proposta": 5526,
+   "porque": "Dúvida: o X vermelho também pode parecer \"errado\""
   },
   {
    "palavra": "luz",
@@ -51,8 +51,8 @@
    "candidatos": [
     8619
    ],
-   "proposta": 0,
-   "porque": ""
+   "proposta": 8619,
+   "porque": "Dúvida: mostra lâmpada; nas frases é a luz em geral, também a do Sol"
   },
   {
    "palavra": "fazer",
@@ -69,7 +69,7 @@
     32751
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Verbo de apoio, sentidos diferentes: realizar, ser feito de, fazer barulho"
   },
   {
    "palavra": "ter",
@@ -86,7 +86,7 @@
     32761
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Verbo de apoio: a mão com a bola mostra segurar"
   },
   {
    "palavra": "planta",
@@ -103,7 +103,7 @@
     24296,
     38613
    ],
-   "proposta": 0,
+   "proposta": 3143,
    "porque": ""
   },
   {
@@ -125,25 +125,25 @@
     28641,
     38057
    ],
-   "proposta": 0,
+   "proposta": 6456,
    "porque": ""
   },
   {
-   "palavra": "ovo",
-   "classe": "substantivo",
+   "palavra": "mudar",
+   "classe": "verbo",
    "grupo": 1,
    "usos": 39,
    "frases": [
-    "nasce de ovo",
-    "Ovíparo: a mãe põe o ovo fora do corpo, e o filhote sai do ovo.",
-    "o ovo fica na mãe"
+    "O que muda nos materiais",
+    "não muda",
+    "A pedra fica quente, mas não muda. Quem mexe com fogo é sempre um adulto."
    ],
    "candidatos": [
-    2427,
-    38868
+    38753,
+    38822
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Uma imagem é de um botão de ligar; a outra, de mudar de casa"
   },
   {
    "palavra": "som",
@@ -158,7 +158,7 @@
    "candidatos": [
     27073
    ],
-   "proposta": 0,
+   "proposta": 27073,
    "porque": ""
   },
   {
@@ -177,7 +177,24 @@
     39879
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é \"permitir\"; as figuras mostram parar ou largar"
+  },
+  {
+   "palavra": "limpo",
+   "classe": "adjetivo",
+   "grupo": 1,
+   "usos": 35,
+   "frases": [
+    "Aqui fica o que a gente faz para cuidar do próprio corpo e mantê-lo limpo.",
+    "O banho deixa o corpo limpo.",
+    "Roupa limpa cuida do corpo."
+   ],
+   "candidatos": [
+    26172,
+    4680
+   ],
+   "proposta": 0,
+   "porque": "Nas frases é \"ser possível\"; as figuras mostram pegar uma bola"
   },
   {
    "palavra": "poder",
@@ -234,6 +251,22 @@
    "porque": ""
   },
   {
+   "palavra": "ouvido",
+   "classe": "substantivo",
+   "grupo": 1,
+   "usos": 25,
+   "frases": [
+    "Olhos e ouvidos",
+    "cotonete no fundo do ouvido",
+    "gritar no ouvido do colega"
+   ],
+   "candidatos": [
+    39498
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
    "palavra": "crescer",
    "classe": "verbo",
    "grupo": 1,
@@ -271,6 +304,25 @@
    "porque": ""
   },
   {
+   "palavra": "cuidar",
+   "classe": "verbo",
+   "grupo": 1,
+   "usos": 20,
+   "frases": [
+    "Separe o que é cuidar do próprio corpo do que é outra coisa.",
+    "Cuidar do corpo",
+    "cuida do corpo"
+   ],
+   "candidatos": [
+    11691,
+    11692,
+    16633,
+    25026
+   ],
+   "proposta": 0,
+   "porque": "Nas frases é cuidar do próprio corpo; as figuras mostram cuidar de doente ou de cachorro"
+  },
+  {
    "palavra": "gente",
    "classe": "substantivo",
    "grupo": 1,
@@ -302,25 +354,6 @@
    "candidatos": [
     4583,
     26716
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "cuidar",
-   "classe": "verbo",
-   "grupo": 1,
-   "usos": 19,
-   "frases": [
-    "Separe o que é cuidar do próprio corpo do que é outra coisa.",
-    "Cuidar do corpo",
-    "cuida do corpo"
-   ],
-   "candidatos": [
-    11691,
-    11692,
-    16633,
-    25026
    ],
    "proposta": 0,
    "porque": ""
@@ -440,21 +473,20 @@
     24459
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases o filhote sai do ovo; as figuras mostram pessoa saindo pela porta"
   },
   {
-   "palavra": "limpo",
-   "classe": "adjetivo",
+   "palavra": "animal",
+   "classe": "substantivo",
    "grupo": 1,
    "usos": 13,
    "frases": [
-    "Aqui fica o que a gente faz para cuidar do próprio corpo e mantê-lo limpo.",
-    "O banho deixa o corpo limpo.",
-    "É o cachorro que fica limpo."
+    "Leve cada animal para o que ele come.",
+    "Carnívoro: caça ou come outros animais, até insetos.",
+    "O leão caça outros animais."
    ],
    "candidatos": [
-    26172,
-    4680
+    8025
    ],
    "proposta": 0,
    "porque": ""
@@ -476,7 +508,7 @@
     28689
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases liga duas ideias, não pergunta a hora; o relógio engana"
   },
   {
    "palavra": "bater",
@@ -517,22 +549,6 @@
    "porque": ""
   },
   {
-   "palavra": "animal",
-   "classe": "substantivo",
-   "grupo": 1,
-   "usos": 11,
-   "frases": [
-    "Carnívoro: caça ou come outros animais, até insetos.",
-    "O leão caça outros animais.",
-    "O tigre caça outros animais."
-   ],
-   "candidatos": [
-    8025
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "bicho",
    "classe": "substantivo",
    "grupo": 1,
@@ -546,7 +562,7 @@
     8025
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O X vermelho parece \"errado\" ou \"não\", e as frases falam de lugar certo"
   },
   {
    "palavra": "lugar",
@@ -579,7 +595,7 @@
     34098
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é queimar a pele; a figura mostra pôr fogo com uma tocha"
   },
   {
    "palavra": "queimar",
@@ -643,7 +659,7 @@
     5908
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Verbo de apoio; as figuras não ajudam nas frases"
   },
   {
    "palavra": "estar",
@@ -665,6 +681,25 @@
    "porque": ""
   },
   {
+   "palavra": "misturar",
+   "classe": "verbo",
+   "grupo": 1,
+   "usos": 9,
+   "frases": [
+    "Aqui ficam as coisas em que dois ou mais componentes estão misturados.",
+    "Café e leite misturados.",
+    "Água, sal e açúcar misturados."
+   ],
+   "candidatos": [
+    5515,
+    5924,
+    5981,
+    7162
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
    "palavra": "árvore",
    "classe": "substantivo",
    "grupo": 1,
@@ -677,6 +712,39 @@
    "candidatos": [
     3057,
     2256
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "ímã",
+   "classe": "substantivo",
+   "grupo": 1,
+   "usos": 8,
+   "frases": [
+    "Alguns metais, como o ferro, são puxados por ímãs.",
+    "A agulha da bússola é um ímã puxado pelo magnetismo da Terra.",
+    "Os enfeites têm um ímã atrás, e a porta tem ferro."
+   ],
+   "candidatos": [
+    8138
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "azul",
+   "classe": "adjetivo",
+   "grupo": 1,
+   "usos": 7,
+   "frases": [
+    "Lixeira azul: o que é feito de papel.",
+    "Vista do espaço, a Terra parece azul por causa dos oceanos.",
+    "o azul do globo"
+   ],
+   "candidatos": [
+    4869,
+    3355
    ],
    "proposta": 0,
    "porque": ""
@@ -710,6 +778,22 @@
    "candidatos": [
     2426,
     10135
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "inseto",
+   "classe": "substantivo",
+   "grupo": 1,
+   "usos": 7,
+   "frases": [
+    "Carnívoro: caça ou come outros animais, até insetos.",
+    "A coruja caça ratos e insetos.",
+    "O quati come frutas, ovos e insetos."
+   ],
+   "candidatos": [
+    7134
    ],
    "proposta": 0,
    "porque": ""
@@ -813,23 +897,7 @@
     37009
    ],
    "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "ímã",
-   "classe": "substantivo",
-   "grupo": 1,
-   "usos": 7,
-   "frases": [
-    "Alguns metais, como o ferro, são puxados por ímãs.",
-    "Os enfeites têm um ímã atrás, e a porta tem ferro.",
-    "O guindaste tem um ímã enorme que puxa o ferro dos carros."
-   ],
-   "candidatos": [
-    8138
-   ],
-   "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é \"ser útil\"; as figuras mostram servir comida ou bebida"
   },
   {
    "palavra": "doença",
@@ -883,7 +951,7 @@
     25171
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é \"ainda que\"; as figuras mostram coisas iguais"
   },
   {
    "palavra": "servir",
@@ -901,7 +969,7 @@
     38707
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é a planta estar viva; as figuras mostram pessoa morando em casa"
   },
   {
    "palavra": "engolir",
@@ -951,7 +1019,7 @@
     32392
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "A pergunta é de que jeito o bicho nasce; toda figura já mostra um jeito (ovo ou bebê)"
   },
   {
    "palavra": "viver",
@@ -967,6 +1035,28 @@
     11605,
     7302,
     35103
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "apertar",
+   "classe": "verbo",
+   "grupo": 1,
+   "usos": 4,
+   "frases": [
+    "Afunda quando a gente aperta e é gostoso de tocar.",
+    "Não amassa nem quebra quando bate ou aperta.",
+    "A borrachinha de cabelo fica larga para passar no rabo de cavalo e logo aperta de novo."
+   ],
+   "candidatos": [
+    5552,
+    7222,
+    11180,
+    26354,
+    32866,
+    37858,
+    38694
    ],
    "proposta": 0,
    "porque": ""
@@ -988,17 +1078,17 @@
    "porque": ""
   },
   {
-   "palavra": "inseto",
-   "classe": "substantivo",
+   "palavra": "marrom",
+   "classe": "adjetivo",
    "grupo": 1,
    "usos": 4,
    "frases": [
-    "Carnívoro: caça ou come outros animais, até insetos.",
-    "A coruja caça ratos e insetos.",
-    "O quati come frutas, ovos e insetos."
+    "Lixeira marrom: restos sólidos de comida e de plantas.",
+    "Vista do espaço, a Terra parece toda marrom, da cor da terra.",
+    "Vista do espaço, a Terra parece azul, branca, verde e marrom."
    ],
    "candidatos": [
-    7134
+    2923
    ],
    "proposta": 0,
    "porque": ""
@@ -1023,7 +1113,7 @@
     37981
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases a luz e a água atravessam; as figuras mostram pessoa atravessando a rua"
   },
   {
    "palavra": "objeto",
@@ -1057,7 +1147,7 @@
     39512
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: jeito, pergunta, igual a; a figura não ajuda"
   },
   {
    "palavra": "transparente",
@@ -1094,6 +1184,22 @@
    "porque": ""
   },
   {
+   "palavra": "amarelo",
+   "classe": "adjetivo",
+   "grupo": 1,
+   "usos": 3,
+   "frases": [
+    "Lixeira amarela: o que é feito de metal.",
+    "febre amarela",
+    "A febre amarela é causada por um vírus, que o mosquito leva."
+   ],
+   "candidatos": [
+    2648
+   ],
+   "proposta": 0,
+   "porque": "Nas frases é ponto de coleta, um lugar; a figura mostra bolinhas"
+  },
+  {
    "palavra": "atravessar",
    "classe": "verbo",
    "grupo": 1,
@@ -1113,18 +1219,17 @@
    "porque": ""
   },
   {
-   "palavra": "azul",
-   "classe": "adjetivo",
+   "palavra": "cerâmica",
+   "classe": "substantivo",
    "grupo": 1,
    "usos": 3,
    "frases": [
-    "Lixeira azul: o que é feito de papel.",
-    "Vista do espaço, a Terra parece azul por causa dos oceanos.",
-    "Vista do espaço, a Terra parece azul, branca, verde e marrom."
+    "cerâmica",
+    "O piso de cerâmica parece mais frio que o tapete no mesmo quarto.",
+    "A cerâmica tira o calor do pé mais depressa que o tapete."
    ],
    "candidatos": [
-    4869,
-    3355
+    37743
    ],
    "proposta": 0,
    "porque": ""
@@ -1144,7 +1249,7 @@
     12313
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "As figuras mostram pessoa sincera (pensa e fala a mesma coisa); nas frases é um fato certo ou não"
   },
   {
    "palavra": "célula",
@@ -1160,7 +1265,7 @@
     36340
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: \"inclusive\" e \"chegar ao fim\""
   },
   {
    "palavra": "céu",
@@ -1192,6 +1297,22 @@
    ],
    "candidatos": [
     7776
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "rasgar",
+   "classe": "verbo",
+   "grupo": 1,
+   "usos": 3,
+   "frases": [
+    "Coisas finas que rasgam e que servem para escrever.",
+    "mapa rasgado",
+    "O balão de festa enche e murcha sem rasgar."
+   ],
+   "candidatos": [
+    2545
    ],
    "proposta": 0,
    "porque": ""
@@ -1248,6 +1369,22 @@
    "porque": ""
   },
   {
+   "palavra": "afundar",
+   "classe": "verbo",
+   "grupo": 1,
+   "usos": 2,
+   "frases": [
+    "Afunda quando a gente aperta e é gostoso de tocar.",
+    "A mola do colchão afunda quando a gente deita e sobe quando levanta."
+   ],
+   "candidatos": [
+    7133,
+    38904
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
    "palavra": "até",
    "classe": "advérbio",
    "grupo": 1,
@@ -1258,6 +1395,23 @@
    ],
    "candidatos": [
     7771
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "barulhento",
+   "classe": "adjetivo",
+   "grupo": 1,
+   "usos": 2,
+   "frases": [
+    "Separe os lugares silenciosos dos lugares barulhentos.",
+    "barulhento"
+   ],
+   "candidatos": [
+    7157,
+    36047,
+    36165
    ],
    "proposta": 0,
    "porque": ""
@@ -1340,10 +1494,10 @@
     5968
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "A figura parece aluno pedindo a palavra; nas frases é \"o que se conhece\""
   },
   {
-   "palavra": "fina",
+   "palavra": "fino",
    "classe": "adjetivo",
    "grupo": 1,
    "usos": 2,
@@ -1354,8 +1508,8 @@
    "candidatos": [
     37064
    ],
-   "proposta": 0,
-   "porque": ""
+   "proposta": 37064,
+   "porque": "Dúvida: há uma barra grossa e uma linha fina, sem dizer qual é a certa"
   },
   {
    "palavra": "leve",
@@ -1389,33 +1543,17 @@
    "porque": ""
   },
   {
-   "palavra": "líquido",
-   "classe": "substantivo",
-   "grupo": 1,
-   "usos": 2,
-   "frases": [
-    "Vira líquido.",
-    "Se o material some e se espalha num líquido."
-   ],
-   "candidatos": [
-    36325
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "marrom",
+   "palavra": "mole",
    "classe": "adjetivo",
    "grupo": 1,
    "usos": 2,
    "frases": [
-    "Lixeira marrom: restos sólidos de comida e de plantas.",
-    "Fica com manchas marrons, com água e ar."
+    "Coisas leves, moles ou duras, que não quebram em cacos, de muitas cores."
    ],
    "candidatos": [
-    2923
+    4578
    ],
-   "proposta": 0,
+   "proposta": 4578,
    "porque": ""
   },
   {
@@ -1432,7 +1570,7 @@
     30015
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é acidente em casa; as figuras mostram batida de carro, avião e trem"
   },
   {
    "palavra": "quanto",
@@ -1446,21 +1584,6 @@
    "candidatos": [
     24731,
     7073
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "rasgar",
-   "classe": "verbo",
-   "grupo": 1,
-   "usos": 2,
-   "frases": [
-    "Coisas finas que rasgam e que servem para escrever.",
-    "O balão de festa enche e murcha sem rasgar."
-   ],
-   "candidatos": [
-    2545
    ],
    "proposta": 0,
    "porque": ""
@@ -1495,6 +1618,21 @@
     8689
    ],
    "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "sólido",
+   "classe": "substantivo",
+   "grupo": 1,
+   "usos": 2,
+   "frases": [
+    "Lixeira marrom: restos sólidos de comida e de plantas.",
+    "A água líquida vira gelo, que é sólido."
+   ],
+   "candidatos": [
+    36323
+   ],
+   "proposta": 36323,
    "porque": ""
   },
   {
@@ -1542,7 +1680,7 @@
     8248
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "A espiral não mostra a ideia de causa"
   },
   {
    "palavra": "acidente",
@@ -1557,20 +1695,6 @@
     15828,
     15830,
     30965
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "amarelo",
-   "classe": "adjetivo",
-   "grupo": 1,
-   "usos": 1,
-   "frases": [
-    "Lixeira amarela: o que é feito de metal."
-   ],
-   "candidatos": [
-    2648
    ],
    "proposta": 0,
    "porque": ""
@@ -1604,22 +1728,6 @@
    "candidatos": [
     6901,
     8025
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "barulhento",
-   "classe": "adjetivo",
-   "grupo": 1,
-   "usos": 1,
-   "frases": [
-    "Separe os lugares silenciosos dos lugares barulhentos."
-   ],
-   "candidatos": [
-    7157,
-    36047,
-    36165
    ],
    "proposta": 0,
    "porque": ""
@@ -1660,6 +1768,20 @@
    "porque": ""
   },
   {
+   "palavra": "carnívoro",
+   "classe": "adjetivo",
+   "grupo": 1,
+   "usos": 1,
+   "frases": [
+    "Carnívoro: caça ou come outros animais, até insetos."
+   ],
+   "candidatos": [
+    8062
+   ],
+   "proposta": 8062,
+   "porque": ""
+  },
+  {
    "palavra": "causas",
    "classe": "substantivo",
    "grupo": 1,
@@ -1687,7 +1809,7 @@
     26753
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Na frase o material se espalha sozinho na água; a figura mostra espalhar molho na forma"
   },
   {
    "palavra": "corte",
@@ -1717,7 +1839,7 @@
     37861
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "A figura tem texto em espanhol"
   },
   {
    "palavra": "difícil",
@@ -1733,7 +1855,7 @@
     32436
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Na frase é furo na pele; a figura mostra pneu furado"
   },
   {
    "palavra": "doenças",
@@ -1812,7 +1934,7 @@
     35669
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Na frase matéria é aquilo de que as coisas são feitas; a figura mostra matéria de escola"
   },
   {
    "palavra": "frase",
@@ -1840,7 +1962,36 @@
     27972
    ],
    "proposta": 0,
+   "porque": "Na frase o vírus se multiplica; as figuras mostram conta de vezes"
+  },
+  {
+   "palavra": "herbívoro",
+   "classe": "adjetivo",
+   "grupo": 1,
+   "usos": 1,
+   "frases": [
+    "Herbívoro: come folhas, frutos, sementes ou capim."
+   ],
+   "candidatos": [
+    8133
+   ],
+   "proposta": 8133,
    "porque": ""
+  },
+  {
+   "palavra": "impermeável",
+   "classe": "substantivo",
+   "grupo": 1,
+   "usos": 1,
+   "frases": [
+    "impermeável"
+   ],
+   "candidatos": [
+    4927,
+    8122
+   ],
+   "proposta": 0,
+   "porque": "Mostra só uma capa de chuva; aqui é a propriedade"
   },
   {
    "palavra": "laranja",
@@ -1899,7 +2050,7 @@
     7151
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Na frase é a função do objeto; a figura mostra pessoa na mesa de trabalho"
   },
   {
    "palavra": "matéria",
@@ -1961,7 +2112,7 @@
     32522
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é \"somente\"; as figuras mostram pessoa sozinha"
   },
   {
    "palavra": "olhos",
@@ -1977,6 +2128,34 @@
    ],
    "proposta": 0,
    "porque": ""
+  },
+  {
+   "palavra": "onívoro",
+   "classe": "adjetivo",
+   "grupo": 1,
+   "usos": 1,
+   "frases": [
+    "Onívoro: come plantas e também animais."
+   ],
+   "candidatos": [
+    8180
+   ],
+   "proposta": 8180,
+   "porque": ""
+  },
+  {
+   "palavra": "ovíparo",
+   "classe": "adjetivo",
+   "grupo": 1,
+   "usos": 1,
+   "frases": [
+    "Ovíparo: a mãe põe o ovo fora do corpo, e o filhote sai do ovo."
+   ],
+   "candidatos": [
+    25284
+   ],
+   "proposta": 0,
+   "porque": "Sentidos diferentes: som alto e armário alto"
   },
   {
    "palavra": "perigo",
@@ -2050,6 +2229,20 @@
    "porque": ""
   },
   {
+   "palavra": "vivíparo",
+   "classe": "adjetivo",
+   "grupo": 1,
+   "usos": 1,
+   "frases": [
+    "Vivíparo: o filhote cresce dentro da mãe, ligado a ela."
+   ],
+   "candidatos": [
+    25528
+   ],
+   "proposta": 25528,
+   "porque": ""
+  },
+  {
    "palavra": "sol",
    "classe": "substantivo",
    "grupo": 2,
@@ -2080,7 +2273,7 @@
     5439
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases entram a chuva, o sol e a luz; as figuras mostram pessoa entrando pela porta"
   },
   {
    "palavra": "só",
@@ -2129,25 +2322,26 @@
     23731
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: sal de cozinha e sais minerais do solo"
   },
   {
    "palavra": "alto",
    "classe": "adjetivo",
    "grupo": 2,
-   "usos": 31,
+   "usos": 36,
    "frases": [
     "remédio no armário alto",
-    "Pode machucar quem escuta: som alto demais ou objeto na orelha.",
-    "Som alto direto no ouvido pode tirar a audição aos poucos."
+    "música alta",
+    "Pode machucar quem escuta: som alto demais ou objeto na orelha."
    ],
    "candidatos": [
     25782,
     4557,
-    39778
+    39778,
+    10193
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: lugar alto e som alto"
   },
   {
    "palavra": "chuva",
@@ -2217,22 +2411,6 @@
    "porque": ""
   },
   {
-   "palavra": "ouvido",
-   "classe": "substantivo",
-   "grupo": 2,
-   "usos": 24,
-   "frases": [
-    "cotonete no fundo do ouvido",
-    "gritar no ouvido do colega",
-    "feijão no ouvido"
-   ],
-   "candidatos": [
-    39498
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "rio",
    "classe": "substantivo",
    "grupo": 2,
@@ -2246,7 +2424,7 @@
     2811
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: passar protetor, pôr em risco, pôr ovo"
   },
   {
    "palavra": "calor",
@@ -2301,6 +2479,22 @@
    "porque": ""
   },
   {
+   "palavra": "sal",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 23,
+   "frases": [
+    "sal na terra",
+    "As raízes tiram do solo água e sais minerais.",
+    "O adubo deixa no solo os sais minerais que a planta usa."
+   ],
+   "candidatos": [
+    25576
+   ],
+   "proposta": 0,
+   "porque": "Nas frases é o fundo do ouvido, do olho e da caverna; a figura mostra o fundo do mar"
+  },
+  {
    "palavra": "madeira",
    "classe": "substantivo",
    "grupo": 2,
@@ -2312,22 +2506,6 @@
    ],
    "candidatos": [
     6143
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "sal",
-   "classe": "substantivo",
-   "grupo": 2,
-   "usos": 22,
-   "frases": [
-    "sal na terra",
-    "As raízes tiram do solo água e sais minerais.",
-    "O adubo deixa no solo os sais minerais que a planta usa."
-   ],
-   "candidatos": [
-    25576
    ],
    "proposta": 0,
    "porque": ""
@@ -2348,7 +2526,7 @@
     39043
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é \"em volta de\"; as figuras mostram pessoa dando meia-volta"
   },
   {
    "palavra": "oceano",
@@ -2380,6 +2558,22 @@
    "candidatos": [
     30383,
     36758
+   ],
+   "proposta": 0,
+   "porque": "Nas frases é \"dar banho\"; as figuras mostram entregar uma bola"
+  },
+  {
+   "palavra": "açúcar",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 20,
+   "frases": [
+    "água com açúcar",
+    "O açúcar do refrigerante não serve à planta.",
+    "O açúcar na água não alimenta a planta."
+   ],
+   "candidatos": [
+    25560
    ],
    "proposta": 0,
    "porque": ""
@@ -2437,22 +2631,6 @@
    "porque": ""
   },
   {
-   "palavra": "açúcar",
-   "classe": "substantivo",
-   "grupo": 2,
-   "usos": 17,
-   "frases": [
-    "água com açúcar",
-    "O açúcar do refrigerante não serve à planta.",
-    "O açúcar na água não alimenta a planta."
-   ],
-   "candidatos": [
-    25560
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "chão",
    "classe": "substantivo",
    "grupo": 2,
@@ -2466,7 +2644,7 @@
     2575
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é vento forte e luz forte; as figuras mostram pessoa musculosa"
   },
   {
    "palavra": "comida",
@@ -2537,6 +2715,22 @@
     31748
    ],
    "proposta": 0,
+   "porque": "Nas frases é o formato das coisas; as figuras mostram forma de bolo"
+  },
+  {
+   "palavra": "areia",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 16,
+   "frases": [
+    "areia salgada da praia",
+    "O sal da areia seca as raízes.",
+    "O grão de areia arranha o olho."
+   ],
+   "candidatos": [
+    4565
+   ],
+   "proposta": 0,
    "porque": ""
   },
   {
@@ -2553,25 +2747,6 @@
     2610,
     4768,
     4769
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "dar",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 16,
-   "frases": [
-    "dar banho no cavalo",
-    "ajudar a dar banho no irmãozinho",
-    "dar banho na tartaruga"
-   ],
-   "candidatos": [
-    28431,
-    38900,
-    17038,
-    17040
    ],
    "proposta": 0,
    "porque": ""
@@ -2611,7 +2786,7 @@
     16119
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é frasco de perfume e de xampu; as figuras mostram pote de tampa larga"
   },
   {
    "palavra": "mão",
@@ -2641,6 +2816,25 @@
    ],
    "candidatos": [
     17322
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "dar",
+   "classe": "verbo",
+   "grupo": 2,
+   "usos": 15,
+   "frases": [
+    "dar banho no cavalo",
+    "ajudar a dar banho no irmãozinho",
+    "dar banho na tartaruga"
+   ],
+   "candidatos": [
+    28431,
+    38900,
+    17038,
+    17040
    ],
    "proposta": 0,
    "porque": ""
@@ -2694,6 +2888,40 @@
     2826
    ],
    "proposta": 0,
+   "porque": "A figura mostra torneira com sal; a água das frases é a do mar"
+  },
+  {
+   "palavra": "velho",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 15,
+   "frases": [
+    "cartaz velho",
+    "chave velha",
+    "telefone velho"
+   ],
+   "candidatos": [
+    11394,
+    4770
+   ],
+   "proposta": 0,
+   "porque": "Sentidos diferentes: lugar vazio no vaso e espaço dos planetas"
+  },
+  {
+   "palavra": "aceso",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 14,
+   "frases": [
+    "vela acesa perto da cortina",
+    "lamparina acesa na mesinha baixa",
+    "Fósforo aceso queima. Fogo é com adulto."
+   ],
+   "candidatos": [
+    4640,
+    26753
+   ],
+   "proposta": 0,
    "porque": ""
   },
   {
@@ -2713,6 +2941,22 @@
    "porque": ""
   },
   {
+   "palavra": "cinza",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 13,
+   "frases": [
+    "cinza quente da fogueira",
+    "A cinza quente queima as raízes.",
+    "Vira cinza e fumaça."
+   ],
+   "candidatos": [
+    3340
+   ],
+   "proposta": 0,
+   "porque": "Mostra a cor; nas frases é a cinza do fogo"
+  },
+  {
    "palavra": "forma",
    "classe": "substantivo",
    "grupo": 2,
@@ -2726,6 +2970,28 @@
     27893,
     32470,
     32532
+   ],
+   "proposta": 0,
+   "porque": "A figura mostra um tomando a bola do outro; nas frases é a raiz ou o ímã que puxa"
+  },
+  {
+   "palavra": "guardar",
+   "classe": "verbo",
+   "grupo": 2,
+   "usos": 13,
+   "frases": [
+    "cofre para guardar o dinheiro",
+    "A arraia de rio guarda os ovos dentro do corpo.",
+    "A jiboia guarda os ovos dentro do corpo até os filhotes saírem."
+   ],
+   "candidatos": [
+    5514,
+    6048,
+    6908,
+    8596,
+    21914,
+    25151,
+    39431
    ],
    "proposta": 0,
    "porque": ""
@@ -2795,29 +3061,7 @@
     39114
    ],
    "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "guardar",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 12,
-   "frases": [
-    "cofre para guardar o dinheiro",
-    "A arraia de rio guarda os ovos dentro do corpo.",
-    "A jiboia guarda os ovos dentro do corpo até os filhotes saírem."
-   ],
-   "candidatos": [
-    5514,
-    6048,
-    6908,
-    8596,
-    21914,
-    25151,
-    39431
-   ],
-   "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: corrente de ferro e corrente elétrica"
   },
   {
    "palavra": "hora",
@@ -2831,6 +3075,22 @@
    ],
    "candidatos": [
     7129
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "lago",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 12,
+   "frases": [
+    "água do lago",
+    "A água doce do lago serve para regar.",
+    "lago calmo"
+   ],
+   "candidatos": [
+    6022
    ],
    "proposta": 0,
    "porque": ""
@@ -2887,6 +3147,38 @@
    "porque": ""
   },
   {
+   "palavra": "puxar",
+   "classe": "verbo",
+   "grupo": 2,
+   "usos": 12,
+   "frases": [
+    "puxar pipa do fio do poste",
+    "água que a raiz puxa do solo",
+    "As raízes puxam a água do solo."
+   ],
+   "candidatos": [
+    39450
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "suco",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 12,
+   "frases": [
+    "garrafa PET para ver o suco",
+    "O plástico da garrafa deixa ver quanto suco tem.",
+    "água sanitária em garrafa de suco"
+   ],
+   "candidatos": [
+    4732
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
    "palavra": "água do mar",
    "classe": "expressão",
    "grupo": 2,
@@ -2903,6 +3195,22 @@
    "porque": ""
   },
   {
+   "palavra": "colher",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 11,
+   "frases": [
+    "colher torta",
+    "A colher é de metal.",
+    "colher na torradeira ligada"
+   ],
+   "candidatos": [
+    2362
+   ],
+   "proposta": 2362,
+   "porque": ""
+  },
+  {
    "palavra": "espaço",
    "classe": "substantivo",
    "grupo": 2,
@@ -2916,23 +3224,24 @@
     25074
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: mesa baixa e falar baixo"
   },
   {
-   "palavra": "lago",
+   "palavra": "mineral",
    "classe": "substantivo",
    "grupo": 2,
    "usos": 11,
    "frases": [
-    "água do lago",
-    "A água doce do lago serve para regar.",
-    "lago calmo"
+    "sais minerais do solo",
+    "As raízes tiram do solo água e sais minerais.",
+    "O adubo deixa no solo os sais minerais que a planta usa."
    ],
    "candidatos": [
-    6022
+    26224,
+    26226
    ],
-   "proposta": 0,
-   "porque": ""
+   "proposta": 26224,
+   "porque": "Dúvida: são cristais; as frases falam dos sais do solo"
   },
   {
    "palavra": "motor",
@@ -2949,7 +3258,7 @@
     39582
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é \"muito\" (bem perto); as figuras mostram \"está bom\""
   },
   {
    "palavra": "pano",
@@ -2969,22 +3278,6 @@
    "porque": ""
   },
   {
-   "palavra": "puxar",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 11,
-   "frases": [
-    "puxar pipa do fio do poste",
-    "As raízes puxam a água do solo.",
-    "Alguns metais, como o ferro, são puxados por ímãs."
-   ],
-   "candidatos": [
-    39450
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "pé",
    "classe": "substantivo",
    "grupo": 2,
@@ -2999,20 +3292,22 @@
     2841
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é a colher de comer; as figuras mostram colher frutas e plantas"
   },
   {
-   "palavra": "suco",
-   "classe": "substantivo",
+   "palavra": "baixo",
+   "classe": "adjetivo",
    "grupo": 2,
-   "usos": 11,
+   "usos": 10,
    "frases": [
-    "garrafa PET para ver o suco",
-    "O plástico da garrafa deixa ver quanto suco tem.",
-    "água sanitária em garrafa de suco"
+    "remédios na mesinha baixa",
+    "lamparina acesa na mesinha baixa",
+    "falar baixo perto do bebê"
    ],
    "candidatos": [
-    4732
+    25839,
+    4571,
+    39777
    ],
    "proposta": 0,
    "porque": ""
@@ -3189,58 +3484,6 @@
    "porque": ""
   },
   {
-   "palavra": "velho",
-   "classe": "adjetivo",
-   "grupo": 2,
-   "usos": 10,
-   "frases": [
-    "cartaz velho",
-    "telefone velho",
-    "gibi velho"
-   ],
-   "candidatos": [
-    11394,
-    4770
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "aceso",
-   "classe": "adjetivo",
-   "grupo": 2,
-   "usos": 9,
-   "frases": [
-    "lamparina acesa na mesinha baixa",
-    "ler com a lâmpada acesa",
-    "sala com a lâmpada acesa"
-   ],
-   "candidatos": [
-    4640,
-    26753
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "baixo",
-   "classe": "adjetivo",
-   "grupo": 2,
-   "usos": 9,
-   "frases": [
-    "remédios na mesinha baixa",
-    "lamparina acesa na mesinha baixa",
-    "falar baixo perto do bebê"
-   ],
-   "candidatos": [
-    25839,
-    4571,
-    39777
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "balde",
    "classe": "substantivo",
    "grupo": 2,
@@ -3296,25 +3539,38 @@
    "porque": ""
   },
   {
-   "palavra": "colher",
-   "classe": "verbo",
+   "palavra": "cheio",
+   "classe": "adjetivo",
    "grupo": 2,
    "usos": 9,
    "frases": [
-    "colher torta",
-    "A colher é de metal.",
-    "colher na torradeira ligada"
+    "secador perto da pia cheia",
+    "museu cheio de visitantes",
+    "igreja cheia na hora da reza"
    ],
    "candidatos": [
-    7227,
-    9043,
-    26533,
-    37694,
-    39443,
-    39444,
-    39874
+    26176,
+    4688,
+    31190
    ],
    "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "cobre",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 9,
+   "frases": [
+    "fio de cobre",
+    "cano de cobre",
+    "tacho de cobre"
+   ],
+   "candidatos": [
+    10287,
+    35953
+   ],
+   "proposta": 35953,
    "porque": ""
   },
   {
@@ -3401,6 +3657,24 @@
    "porque": ""
   },
   {
+   "palavra": "molhado",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 9,
+   "frases": [
+    "chão molhado no banheiro",
+    "TV com o fio molhado",
+    "No chão molhado a gente escorrega."
+   ],
+   "candidatos": [
+    25253,
+    4697,
+    6149
+   ],
+   "proposta": 25253,
+   "porque": ""
+  },
+  {
    "palavra": "neve",
    "classe": "substantivo",
    "grupo": 2,
@@ -3447,6 +3721,25 @@
     6594
    ],
    "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "salgado",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 9,
+   "frases": [
+    "A água do mar é salgada só perto da praia.",
+    "A água dos rios é salgada como a do mar.",
+    "A maior parte da água é salgada e não serve para beber."
+   ],
+   "candidatos": [
+    32524,
+    4739,
+    32152,
+    37759
+   ],
+   "proposta": 32524,
    "porque": ""
   },
   {
@@ -3533,7 +3826,7 @@
     2269
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é o plástico da garrafa; a figura mostra exame do cérebro"
   },
   {
    "palavra": "café",
@@ -3571,23 +3864,6 @@
     2339,
     3206,
     6981
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "cobre",
-   "classe": "substantivo",
-   "grupo": 2,
-   "usos": 8,
-   "frases": [
-    "fio de cobre",
-    "cano de cobre",
-    "tacho de cobre"
-   ],
-   "candidatos": [
-    10287,
-    35953
    ],
    "proposta": 0,
    "porque": ""
@@ -3648,6 +3924,41 @@
    "porque": ""
   },
   {
+   "palavra": "ler",
+   "classe": "verbo",
+   "grupo": 2,
+   "usos": 8,
+   "frases": [
+    "ler com a lâmpada acesa",
+    "A turma inteira lê em silêncio.",
+    "Leia cada frase sobre a Terra e decida se ela é verdade."
+   ],
+   "candidatos": [
+    7141,
+    2447,
+    28643,
+    31680
+   ],
+   "proposta": 0,
+   "porque": "Nas frases é trocar de roupa; as figuras mostram duas pessoas trocando bolas"
+  },
+  {
+   "palavra": "ligado",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 8,
+   "frases": [
+    "colher na torradeira ligada",
+    "A porta do forno ligado queima.",
+    "galpão vazio com a serra ligada"
+   ],
+   "candidatos": [
+    26753
+   ],
+   "proposta": 0,
+   "porque": "Mostra uma lâmpada acesa; nas frases são aparelhos ligados"
+  },
+  {
    "palavra": "lápis",
    "classe": "substantivo",
    "grupo": 2,
@@ -3681,6 +3992,23 @@
    "porque": ""
   },
   {
+   "palavra": "tábua",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 8,
+   "frases": [
+    "tábua para picar a cebola",
+    "A tábua é dura para a faca não furar.",
+    "tábua"
+   ],
+   "candidatos": [
+    6143,
+    9090
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
    "palavra": "aquário",
    "classe": "substantivo",
    "grupo": 2,
@@ -3696,7 +4024,7 @@
     26618
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é o cabo da panela; a figura mostra fio elétrico"
   },
   {
    "palavra": "cabeça",
@@ -3766,7 +4094,7 @@
     5485
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é cilindro de gás; a figura mostra a forma cilindro"
   },
   {
    "palavra": "gelatina",
@@ -3796,6 +4124,39 @@
    ],
    "candidatos": [
     2445
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "líquido",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 7,
+   "frases": [
+    "sabão líquido aberto no chão",
+    "Vira líquido.",
+    "A manteiga vira líquido no calor."
+   ],
+   "candidatos": [
+    36325
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "mata",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 7,
+   "frases": [
+    "mata fechada à noite",
+    "À noite, na mata, quase não há luz.",
+    "Nas fotos de satélite, as matas aparecem verdes."
+   ],
+   "candidatos": [
+    2666,
+    3385
    ],
    "proposta": 0,
    "porque": ""
@@ -3849,6 +4210,22 @@
    ],
    "candidatos": [
     38355
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "prata",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 7,
+   "frases": [
+    "barra de prata",
+    "anel de prata pura",
+    "colher de prata pura"
+   ],
+   "candidatos": [
+    6183
    ],
    "proposta": 0,
    "porque": ""
@@ -3948,6 +4325,23 @@
    "porque": ""
   },
   {
+   "palavra": "telhado",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 7,
+   "frases": [
+    "telhado para a chuva não entrar",
+    "O telhado não deixa a chuva entrar na casa.",
+    "telhado de telhas"
+   ],
+   "candidatos": [
+    2584,
+    25879
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
    "palavra": "trocar",
    "classe": "verbo",
    "grupo": 2,
@@ -3980,6 +4374,23 @@
     34357
    ],
    "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "aberto",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 6,
+   "frases": [
+    "tesoura aberta no sofá",
+    "sabão líquido aberto no chão",
+    "lata aberta com a tampa solta"
+   ],
+   "candidatos": [
+    4549,
+    36309
+   ],
+   "proposta": 4549,
    "porque": ""
   },
   {
@@ -4054,7 +4465,7 @@
     6948
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é \"ser visto na foto\"; as figuras mostram ter uma ideia ou pessoa na janela"
   },
   {
    "palavra": "campo",
@@ -4140,6 +4551,22 @@
    "porque": ""
   },
   {
+   "palavra": "cola",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 6,
+   "frases": [
+    "cola",
+    "A cola gruda nas folhas e faz mal.",
+    "Água, cola e pó colorido."
+   ],
+   "candidatos": [
+    37499
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
    "palavra": "escola",
    "classe": "substantivo",
    "grupo": 2,
@@ -4156,6 +4583,41 @@
    ],
    "proposta": 0,
    "porque": ""
+  },
+  {
+   "palavra": "escuro",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 6,
+   "frases": [
+    "escuro do armário",
+    "No escuro a planta não faz o seu alimento.",
+    "soldador de máscara escura"
+   ],
+   "candidatos": [
+    4710,
+    26993,
+    26266
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "fechado",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 6,
+   "frases": [
+    "faca na gaveta fechada",
+    "dentro da mochila fechada",
+    "quarto de dia com a cortina fechada"
+   ],
+   "candidatos": [
+    4596,
+    36311
+   ],
+   "proposta": 0,
+   "porque": "Sentidos diferentes: escada de degraus e escada de mão para pintar"
   },
   {
    "palavra": "festa",
@@ -4195,25 +4657,6 @@
    "porque": ""
   },
   {
-   "palavra": "ler",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 6,
-   "frases": [
-    "ler com a lâmpada acesa",
-    "A turma inteira lê em silêncio.",
-    "Leia cada frase sobre a Terra e decida se ela é verdade."
-   ],
-   "candidatos": [
-    7141,
-    2447,
-    28643,
-    31680
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "música",
    "classe": "substantivo",
    "grupo": 2,
@@ -4245,6 +4688,23 @@
     6564,
     2474,
     28673
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "oxigênio",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 6,
+   "frases": [
+    "o oxigênio",
+    "O ar da Terra tem o oxigênio que respiramos.",
+    "O ar tem oxigênio, que os seres vivos respiram."
+   ],
+   "candidatos": [
+    10317,
+    24216
    ],
    "proposta": 0,
    "porque": ""
@@ -4299,22 +4759,6 @@
    "porque": ""
   },
   {
-   "palavra": "prata",
-   "classe": "substantivo",
-   "grupo": 2,
-   "usos": 6,
-   "frases": [
-    "barra de prata",
-    "anel de prata pura",
-    "colher de prata pura"
-   ],
-   "candidatos": [
-    6183
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "rato",
    "classe": "substantivo",
    "grupo": 2,
@@ -4331,7 +4775,7 @@
     28845
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: máscara de carnaval e máscara de solda"
   },
   {
    "palavra": "rosto",
@@ -4387,6 +4831,24 @@
    "porque": ""
   },
   {
+   "palavra": "soltar",
+   "classe": "verbo",
+   "grupo": 2,
+   "usos": 6,
+   "frases": [
+    "lata aberta com a tampa solta",
+    "tapete solto no corredor",
+    "O tapete solto escorrega e a gente cai."
+   ],
+   "candidatos": [
+    6215,
+    37783,
+    37858
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
    "palavra": "tartaruga",
    "classe": "substantivo",
    "grupo": 2,
@@ -4405,6 +4867,23 @@
    "porque": ""
   },
   {
+   "palavra": "tomada",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 6,
+   "frases": [
+    "dedo na tomada",
+    "tomada com protetor",
+    "A eletricidade da tomada passa pelo corpo."
+   ],
+   "candidatos": [
+    2373,
+    32888
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
    "palavra": "trilho",
    "classe": "substantivo",
    "grupo": 2,
@@ -4418,7 +4897,7 @@
     7299
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "A figura parece uma batata rachada; não mostra coisa velha"
   },
   {
    "palavra": "vento",
@@ -4466,7 +4945,7 @@
     8291
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é som alto; a figura mostra mulher alta"
   },
   {
    "palavra": "aparecer",
@@ -4578,24 +5057,6 @@
    "porque": ""
   },
   {
-   "palavra": "cheio",
-   "classe": "adjetivo",
-   "grupo": 2,
-   "usos": 5,
-   "frases": [
-    "museu cheio de visitantes",
-    "escritório cheio de gente trabalhando",
-    "ginásio cheio com a torcida gritando"
-   ],
-   "candidatos": [
-    26176,
-    4688,
-    31190
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "circo",
    "classe": "substantivo",
    "grupo": 2,
@@ -4648,19 +5109,18 @@
    "porque": ""
   },
   {
-   "palavra": "escuro",
-   "classe": "adjetivo",
+   "palavra": "escovar",
+   "classe": "verbo",
    "grupo": 2,
    "usos": 5,
    "frases": [
-    "escuro do armário",
-    "soldador de máscara escura",
-    "Separe os lugares claros dos lugares escuros."
+    "escovar o sapato",
+    "escovar a língua",
+    "escovar o tapete"
    ],
    "candidatos": [
-    4710,
-    26993,
-    26266
+    5425,
+    39427
    ],
    "proposta": 0,
    "porque": ""
@@ -4721,6 +5181,45 @@
     36209,
     37408,
     38083
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "inteiro",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 5,
+   "frases": [
+    "saco inteiro de adubo no vasinho",
+    "A turma inteira lê em silêncio.",
+    "Quando é noite no Brasil, é noite na Terra inteira."
+   ],
+   "candidatos": [
+    5455
+   ],
+   "proposta": 5455,
+   "porque": "Dúvida: é um círculo inteiro; as frases falam de turma, Terra e praça"
+  },
+  {
+   "palavra": "ligar",
+   "classe": "verbo",
+   "grupo": 2,
+   "usos": 5,
+   "frases": [
+    "forno aberto e ligado",
+    "Todas as lâmpadas da loja estão ligadas.",
+    "os mares ligados"
+   ],
+   "candidatos": [
+    8243,
+    8555,
+    21818,
+    21980,
+    23967,
+    32324,
+    36305,
+    36306
    ],
    "proposta": 0,
    "porque": ""
@@ -4827,7 +5326,7 @@
     36793
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Nas frases é água doce, sem sal; as figuras mostram bala e gosto de açúcar"
   },
   {
    "palavra": "obra",
@@ -4861,6 +5360,24 @@
     2381,
     24711,
     28659
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "pentear",
+   "classe": "verbo",
+   "grupo": 2,
+   "usos": 5,
+   "frases": [
+    "pentear o cabelo",
+    "pentear o cabelo da boneca",
+    "pentear o cabelo da vovó"
+   ],
+   "candidatos": [
+    26947,
+    2512,
+    22029
    ],
    "proposta": 0,
    "porque": ""
@@ -4942,22 +5459,6 @@
    "porque": ""
   },
   {
-   "palavra": "velha",
-   "classe": "adjetivo",
-   "grupo": 2,
-   "usos": 5,
-   "frases": [
-    "chave velha",
-    "tinta velha",
-    "escova de dentes velha"
-   ],
-   "candidatos": [
-    11394
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "xampu",
    "classe": "substantivo",
    "grupo": 2,
@@ -4990,17 +5491,18 @@
    "porque": ""
   },
   {
-   "palavra": "alta",
-   "classe": "adjetivo",
+   "palavra": "almofada",
+   "classe": "substantivo",
    "grupo": 2,
    "usos": 4,
    "frases": [
-    "música alta",
-    "De perto, a buzina é alta demais.",
-    "No show a música é muito alta."
+    "almofada para encostar as costas",
+    "A almofada é fofa para encostar.",
+    "lavar a almofada"
    ],
    "candidatos": [
-    10193
+    2250,
+    3264
    ],
    "proposta": 0,
    "porque": ""
@@ -5054,7 +5556,7 @@
     3063
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: forno ligado e mares ligados uns aos outros"
   },
   {
    "palavra": "cadeado",
@@ -5086,7 +5588,7 @@
     38031
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "A figura mostra moedas de euro, não de real"
   },
   {
    "palavra": "caixa fechada",
@@ -5103,6 +5605,25 @@
    ],
    "proposta": 0,
    "porque": ""
+  },
+  {
+   "palavra": "calmo",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 4,
+   "frases": [
+    "lago calmo",
+    "veleiro no mar calmo",
+    "deserto numa noite calma"
+   ],
+   "candidatos": [
+    31310,
+    38050,
+    38932,
+    38931
+   ],
+   "proposta": 0,
+   "porque": "Mostra uma pessoa calma; aqui é o lago, o mar e a noite"
   },
   {
    "palavra": "capivara",
@@ -5140,23 +5661,6 @@
    "porque": ""
   },
   {
-   "palavra": "cheia",
-   "classe": "adjetivo",
-   "grupo": 2,
-   "usos": 4,
-   "frases": [
-    "secador perto da pia cheia",
-    "igreja cheia na hora da reza",
-    "praça cheia de postes à noite"
-   ],
-   "candidatos": [
-    4688,
-    31190
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "coelho",
    "classe": "substantivo",
    "grupo": 2,
@@ -5188,22 +5692,6 @@
     4666,
     5966,
     6068
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "cola",
-   "classe": "substantivo",
-   "grupo": 2,
-   "usos": 4,
-   "frases": [
-    "cola",
-    "A cola gruda nas folhas e faz mal.",
-    "A cola seca e fica dura."
-   ],
-   "candidatos": [
-    37499
    ],
    "proposta": 0,
    "porque": ""
@@ -5344,7 +5832,7 @@
     31837
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: tampa solta, soltar veneno na terra e soltar pipa"
   },
   {
    "palavra": "elefante",
@@ -5390,23 +5878,6 @@
    ],
    "candidatos": [
     2651
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "escovar",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 4,
-   "frases": [
-    "escovar o sapato",
-    "escovar a língua",
-    "escovar o tapete"
-   ],
-   "candidatos": [
-    5425,
-    39427
    ],
    "proposta": 0,
    "porque": ""
@@ -5547,29 +6018,6 @@
    "porque": ""
   },
   {
-   "palavra": "ligar",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 4,
-   "frases": [
-    "forno aberto e ligado",
-    "os mares ligados",
-    "Todos os oceanos se ligam uns aos outros."
-   ],
-   "candidatos": [
-    8243,
-    8555,
-    21818,
-    21980,
-    23967,
-    32324,
-    36305,
-    36306
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "livro",
    "classe": "substantivo",
    "grupo": 2,
@@ -5584,7 +6032,7 @@
     2450
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: \"acabou de ferver\", o ar termina, \"acabar com os peixes\""
   },
   {
    "palavra": "moeda",
@@ -5600,7 +6048,7 @@
     8633
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: apagar a lousa e apagar a luz"
   },
   {
    "palavra": "orelha",
@@ -5619,38 +6067,20 @@
    "porque": ""
   },
   {
-   "palavra": "oxigênio",
-   "classe": "substantivo",
+   "palavra": "perto",
+   "classe": "adjetivo",
    "grupo": 2,
    "usos": 4,
    "frases": [
-    "o oxigênio",
-    "O ar da Terra tem o oxigênio que respiramos.",
-    "O ar tem oxigênio, que os seres vivos respiram."
+    "buzina bem de perto",
+    "trio elétrico bem de perto",
+    "cachoeira grande de perto"
    ],
    "candidatos": [
-    10317,
-    24216
+    30383,
+    36758
    ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "pentear",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 4,
-   "frases": [
-    "pentear o cabelo",
-    "pentear o cabelo da boneca",
-    "pentear o cabelo da vovó"
-   ],
-   "candidatos": [
-    26947,
-    2512,
-    22029
-   ],
-   "proposta": 0,
+   "proposta": 30383,
    "porque": ""
   },
   {
@@ -5703,6 +6133,24 @@
     33065
    ],
    "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "quebrado",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 4,
+   "frases": [
+    "balde quebrado",
+    "cadeado quebrado",
+    "copo quebrado"
+   ],
+   "candidatos": [
+    32388,
+    4736,
+    26861
+   ],
+   "proposta": 4736,
    "porque": ""
   },
   {
@@ -5774,7 +6222,7 @@
     32923
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "As figuras mostram uma pessoa calma; as frases falam de lago e mar calmos"
   },
   {
    "palavra": "seres vivos",
@@ -5810,7 +6258,7 @@
     24404
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "A espiral não mostra a ideia de causa"
   },
   {
    "palavra": "serrote",
@@ -5824,24 +6272,6 @@
    ],
    "candidatos": [
     2799
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "soltar",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 4,
-   "frases": [
-    "lata aberta com a tampa solta",
-    "A pilha solta na terra coisas que fazem mal.",
-    "Não se solta pipa perto dos fios do poste."
-   ],
-   "candidatos": [
-    6215,
-    37783,
-    37858
    ],
    "proposta": 0,
    "porque": ""
@@ -5879,7 +6309,7 @@
     36669
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: \"colado\" (muito perto), a cola e colar papel"
   },
   {
    "palavra": "tesoura",
@@ -5914,7 +6344,7 @@
     2583
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: encostar as costas e porta encostada (quase fechada)"
   },
   {
    "palavra": "tijolo",
@@ -5930,7 +6360,7 @@
     2951
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra bandeirinhas de festa; as frases falam de ímãs de geladeira"
   },
   {
    "palavra": "tv",
@@ -5993,6 +6423,22 @@
    ],
    "candidatos": [
     6043
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "óculos",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 4,
+   "frases": [
+    "óculos para enxergar melhor",
+    "São as lentes dos óculos que ficam limpas.",
+    "pó de serra sem óculos"
+   ],
+   "candidatos": [
+    3329
    ],
    "proposta": 0,
    "porque": ""
@@ -6104,7 +6550,7 @@
     28495
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra pintura de rua (grafite no muro), não o grafite do lápis"
   },
   {
    "palavra": "bacia",
@@ -6186,7 +6632,7 @@
     10238
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: jogar para cima (lançar) e jogar (outra ação)"
   },
   {
    "palavra": "buzina",
@@ -6218,7 +6664,7 @@
     8045
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: \"logo acima\" (perto) e logo depois (tempo)"
   },
   {
    "palavra": "cadeira",
@@ -6235,24 +6681,6 @@
     4960,
     4961,
     6614
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "calmo",
-   "classe": "adjetivo",
-   "grupo": 2,
-   "usos": 3,
-   "frases": [
-    "lago calmo",
-    "veleiro no mar calmo",
-    "No lago calmo só se ouve a água."
-   ],
-   "candidatos": [
-    31310,
-    38050,
-    38932
    ],
    "proposta": 0,
    "porque": ""
@@ -6307,7 +6735,7 @@
     21838
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra perna de cavalo e pé de pato; as frases falam de cachorro e gato"
   },
   {
    "palavra": "centro",
@@ -6322,25 +6750,6 @@
    "candidatos": [
     5424,
     15748
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "colar",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 3,
-   "frases": [
-    "colado na caixa de som do show",
-    "Água, cola e pó colorido.",
-    "cola secando"
-   ],
-   "candidatos": [
-    2511,
-    7036,
-    24757,
-    24828
    ],
    "proposta": 0,
    "porque": ""
@@ -6464,7 +6873,7 @@
     5946
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra porão de casa; as frases falam mais do porão do navio"
   },
   {
    "palavra": "folhas",
@@ -6548,7 +6957,7 @@
     24921
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Parece copo de água com gás; confunde com água"
   },
   {
    "palavra": "globo terrestre",
@@ -6702,6 +7111,24 @@
    "porque": ""
   },
   {
+   "palavra": "machado",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 3,
+   "frases": [
+    "machado para rachar lenha",
+    "O machado precisa ser duro para cortar a lenha.",
+    "machado molhado"
+   ],
+   "candidatos": [
+    6519,
+    32610,
+    32611
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
    "palavra": "margarina",
    "classe": "substantivo",
    "grupo": 2,
@@ -6732,6 +7159,58 @@
    ],
    "proposta": 0,
    "porque": ""
+  },
+  {
+   "palavra": "meia",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 3,
+   "frases": [
+    "trocar as meias",
+    "Meia limpa cuida dos pés.",
+    "meias"
+   ],
+   "candidatos": [
+    2298,
+    8339
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "minhoca",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 3,
+   "frases": [
+    "húmus de minhoca",
+    "A galinha come milho e minhocas.",
+    "O sabiá come frutas e minhocas."
+   ],
+   "candidatos": [
+    2935
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "nadar",
+   "classe": "verbo",
+   "grupo": 2,
+   "usos": 3,
+   "frases": [
+    "nadar de olhos abertos em água suja",
+    "nadar no rio",
+    "Nadar não muda o caminho da água."
+   ],
+   "candidatos": [
+    6568,
+    24903,
+    25075,
+    31460
+   ],
+   "proposta": 0,
+   "porque": "Mostra medir a altura de uma pessoa; as frases falam de \"na altura do rosto\" e da altura do ar"
   },
   {
    "palavra": "pata",
@@ -6801,7 +7280,7 @@
     15919
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra atividades de escola; as frases falam de vulcão em atividade"
   },
   {
    "palavra": "pipa",
@@ -6865,6 +7344,23 @@
    ],
    "candidatos": [
     2828
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "polvo",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 3,
+   "frases": [
+    "polvo",
+    "O polvo põe ovos numa toca no mar.",
+    "Há peixes, polvos e outros bichos até no fundo dos oceanos."
+   ],
+   "candidatos": [
+    3379,
+    26350
    ],
    "proposta": 0,
    "porque": ""
@@ -6986,7 +7482,7 @@
     7230
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Parece barra de ouro; a medalha de terceiro lugar confunde"
   },
   {
    "palavra": "represa",
@@ -7173,22 +7669,6 @@
    "porque": ""
   },
   {
-   "palavra": "óculos",
-   "classe": "substantivo",
-   "grupo": 2,
-   "usos": 3,
-   "frases": [
-    "óculos para enxergar melhor",
-    "São as lentes dos óculos que ficam limpas.",
-    "pó de serra sem óculos"
-   ],
-   "candidatos": [
-    3329
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "ajudar",
    "classe": "verbo",
    "grupo": 2,
@@ -7207,7 +7687,7 @@
     37539
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra casco de animal; as frases falam do casco do navio"
   },
   {
    "palavra": "altura",
@@ -7225,6 +7705,22 @@
    ],
    "proposta": 0,
    "porque": ""
+  },
+  {
+   "palavra": "apagado",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 2,
+   "frases": [
+    "quarto com a lâmpada apagada à noite",
+    "Com a lâmpada apagada, quase não há luz no quarto."
+   ],
+   "candidatos": [
+    26993,
+    8252
+   ],
+   "proposta": 0,
+   "porque": "Mostra uma vela; nas frases são lâmpadas"
   },
   {
    "palavra": "aranha",
@@ -7261,7 +7757,7 @@
     34469
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra barraca que vende vasos; as frases falam do piso de cerâmica"
   },
   {
    "palavra": "assustar",
@@ -7278,7 +7774,7 @@
     37772
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra um lobisomem; as frases falam de pássaros"
   },
   {
    "palavra": "atividade",
@@ -7529,7 +8025,7 @@
     2309
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra caixa de sabão em pó; no Brasil detergente é o líquido de lavar louça"
   },
   {
    "palavra": "canoa",
@@ -7609,7 +8105,7 @@
     38332
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra erguer um bebê; as frases falam de erguer parede e de guindaste"
   },
   {
    "palavra": "carroça",
@@ -7677,7 +8173,7 @@
    "porque": ""
   },
   {
-   "palavra": "castanho",
+   "palavra": "castanha",
    "classe": "substantivo",
    "grupo": 2,
    "usos": 2,
@@ -7689,8 +8185,8 @@
     3183,
     8302
    ],
-   "proposta": 0,
-   "porque": ""
+   "proposta": 3183,
+   "porque": "Dúvida: é a castanha europeia, não a do Pará"
   },
   {
    "palavra": "castelo",
@@ -7727,16 +8223,17 @@
    "porque": ""
   },
   {
-   "palavra": "cerâmica",
+   "palavra": "cebola",
    "classe": "substantivo",
    "grupo": 2,
    "usos": 2,
    "frases": [
-    "O piso de cerâmica parece mais frio que o tapete no mesmo quarto.",
-    "A cerâmica tira o calor do pé mais depressa que o tapete."
+    "tábua para picar a cebola",
+    "Tomate, cebola, vinagre e azeite misturados."
    ],
    "candidatos": [
-    37743
+    2323,
+    35157
    ],
    "proposta": 0,
    "porque": ""
@@ -7769,7 +8266,7 @@
     4599
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: mata fechada (cheia de árvores) e fechar o estojo"
   },
   {
    "palavra": "chuveiro",
@@ -7784,7 +8281,7 @@
     2370
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra zíper; as frases falam de um fecho com ímã"
   },
   {
    "palavra": "cinema",
@@ -7911,7 +8408,7 @@
     24905
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra gelo no telhado e estrada com gelo, não a geada nas folhas"
   },
   {
    "palavra": "corvo",
@@ -7926,7 +8423,7 @@
     4619
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra sala de exercícios; as frases falam do ginásio com torcida"
   },
   {
    "palavra": "creme",
@@ -7960,7 +8457,22 @@
     21494
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra a mão girando um disco; as frases falam de dar a volta em torno do Sol"
+  },
+  {
+   "palavra": "dado",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 2,
+   "frases": [
+    "dado",
+    "Este dado é de plástico."
+   ],
+   "candidatos": [
+    2731
+   ],
+   "proposta": 0,
+   "porque": "Mostra grampo de papel; as frases parecem falar de grampo de cabelo"
   },
   {
    "palavra": "deitar",
@@ -8021,7 +8533,7 @@
     28245
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra a comida de grão-de-bico, não o adubo de minhoca"
   },
   {
    "palavra": "eclipse",
@@ -8069,7 +8581,7 @@
     30032
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra neve; uma frase testa se neva em todo o Brasil, e a figura levaria ao erro"
   },
   {
    "palavra": "erguer",
@@ -8123,22 +8635,6 @@
    "porque": ""
   },
   {
-   "palavra": "esquentar",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 2,
-   "frases": [
-    "A colher de metal esquentou no café; a de pau ficou fria.",
-    "esquentar o planeta"
-   ],
-   "candidatos": [
-    8520,
-    38711
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "estante",
    "classe": "substantivo",
    "grupo": 2,
@@ -8169,7 +8665,7 @@
     6494
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra bote de borracha sem motor; as frases falam do motor da lancha"
   },
   {
    "palavra": "estojo",
@@ -8314,6 +8810,24 @@
    "porque": ""
   },
   {
+   "palavra": "flutuar",
+   "classe": "verbo",
+   "grupo": 2,
+   "usos": 2,
+   "frases": [
+    "A tora de madeira flutua no rio, e a pedra vai para o fundo.",
+    "O navio de aço flutua porque o casco é cheio de ar."
+   ],
+   "candidatos": [
+    21874,
+    21876,
+    31121,
+    32904
+   ],
+   "proposta": 21876,
+   "porque": ""
+  },
+  {
    "palavra": "fogueira",
    "classe": "substantivo",
    "grupo": 2,
@@ -8357,7 +8871,7 @@
     28571
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mãos segurando um relógio: não mostra que o café continua quente"
   },
   {
    "palavra": "gado",
@@ -8527,21 +9041,6 @@
    ],
    "candidatos": [
     8607
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "inteiro",
-   "classe": "adjetivo",
-   "grupo": 2,
-   "usos": 2,
-   "frases": [
-    "saco inteiro de adubo no vasinho",
-    "Nos polos faz frio o ano inteiro e o gelo fica."
-   ],
-   "candidatos": [
-    5455
    ],
    "proposta": 0,
    "porque": ""
@@ -8742,7 +9241,7 @@
     6158
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra a hora do lanche; as frases falam de descansar o ouvido"
   },
   {
    "palavra": "lousa",
@@ -8835,7 +9334,7 @@
     26196
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra brinquedo de pinos coloridos; as frases falam dos pinos do carregador"
   },
   {
    "palavra": "manter",
@@ -8864,37 +9363,6 @@
    "candidatos": [
     26845,
     3128
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "meia",
-   "classe": "substantivo",
-   "grupo": 2,
-   "usos": 2,
-   "frases": [
-    "trocar as meias",
-    "Meia limpa cuida dos pés."
-   ],
-   "candidatos": [
-    2298,
-    8339
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "mel",
-   "classe": "substantivo",
-   "grupo": 2,
-   "usos": 2,
-   "frases": [
-    "mel puro",
-    "O mel tem água e vários açúcares."
-   ],
-   "candidatos": [
-    2911
    ],
    "proposta": 0,
    "porque": ""
@@ -8978,7 +9446,7 @@
     34743
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra porção de comida; as frases falam de porções de terra"
   },
   {
    "palavra": "mola",
@@ -9046,6 +9514,21 @@
    "porque": ""
   },
   {
+   "palavra": "murcho",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 2,
+   "frases": [
+    "A bola murcha um pouco ao bater no chão e pula de novo.",
+    "O balão de festa enche e murcha sem rasgar."
+   ],
+   "candidatos": [
+    11310
+   ],
+   "proposta": 0,
+   "porque": "Mostra uma flor murcha; aqui é a bola que murcha"
+  },
+  {
    "palavra": "muro",
    "classe": "substantivo",
    "grupo": 2,
@@ -9080,22 +9563,22 @@
    "porque": ""
   },
   {
-   "palavra": "nadar",
-   "classe": "verbo",
+   "palavra": "nublado",
+   "classe": "adjetivo",
    "grupo": 2,
    "usos": 2,
    "frases": [
-    "nadar de olhos abertos em água suja",
-    "nadar no rio"
+    "praia numa noite nublada",
+    "deserto numa noite nublada"
    ],
    "candidatos": [
-    6568,
-    24903,
-    25075,
-    31460
+    34383,
+    2882,
+    25636,
+    34061
    ],
-   "proposta": 0,
-   "porque": ""
+   "proposta": 34061,
+   "porque": "Dúvida: mostra o dia; as frases falam da noite"
   },
   {
    "palavra": "oceano atlântico",
@@ -9267,6 +9750,23 @@
    "porque": ""
   },
   {
+   "palavra": "pescar",
+   "classe": "verbo",
+   "grupo": 2,
+   "usos": 2,
+   "frases": [
+    "pescar demais no rio",
+    "Pescar demais acaba com os peixes, mas não muda o caminho da água."
+   ],
+   "candidatos": [
+    4718,
+    6592,
+    11339
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
    "palavra": "pescoço",
    "classe": "substantivo",
    "grupo": 2,
@@ -9384,19 +9884,18 @@
    "porque": ""
   },
   {
-   "palavra": "polvo",
+   "palavra": "planície",
    "classe": "substantivo",
    "grupo": 2,
    "usos": 2,
    "frases": [
-    "polvo",
-    "O polvo põe ovos numa toca no mar."
+    "Na Terra há montanhas, planícies e vales.",
+    "A Terra tem montanhas, planícies e vales."
    ],
    "candidatos": [
-    3379,
-    26350
+    20395
    ],
-   "proposta": 0,
+   "proposta": 20395,
    "porque": ""
   },
   {
@@ -9414,7 +9913,7 @@
     25622
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra reservatório de água; as frases falam do tanque de lavar roupa"
   },
   {
    "palavra": "porção",
@@ -9429,7 +9928,7 @@
     37270
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: \"tomada\" (de energia) e tomar (beber)"
   },
   {
    "palavra": "poça",
@@ -9478,7 +9977,7 @@
    "porque": ""
   },
   {
-   "palavra": "preta",
+   "palavra": "preto",
    "classe": "adjetivo",
    "grupo": 2,
    "usos": 2,
@@ -9489,7 +9988,7 @@
    "candidatos": [
     2886
    ],
-   "proposta": 0,
+   "proposta": 2886,
    "porque": ""
   },
   {
@@ -9590,6 +10089,42 @@
    "porque": ""
   },
   {
+   "palavra": "raposa",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 2,
+   "frases": [
+    "raposa",
+    "A raposa come frutas, insetos e bichos pequenos."
+   ],
+   "candidatos": [
+    2623
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "reciclar",
+   "classe": "verbo",
+   "grupo": 2,
+   "usos": 2,
+   "frases": [
+    "reciclar latas",
+    "Reciclar é bom, mas não muda o caminho da água."
+   ],
+   "candidatos": [
+    8205,
+    27210,
+    27212,
+    27214,
+    27216,
+    27208,
+    38206
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
    "palavra": "recreio",
    "classe": "substantivo",
    "grupo": 2,
@@ -9618,6 +10153,21 @@
    ],
    "candidatos": [
     24360
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "resfriado",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 2,
+   "frases": [
+    "resfriado",
+    "O resfriado é causado por vírus."
+   ],
+   "candidatos": [
+    26384
    ],
    "proposta": 0,
    "porque": ""
@@ -9728,7 +10278,7 @@
     5579
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra a mão pondo sal; as frases falam de areia e mar salgados"
   },
   {
    "palavra": "sapo",
@@ -9814,7 +10364,7 @@
     6891
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra o andar de um prédio; a frase fala de andar de barco"
   },
   {
    "palavra": "sola",
@@ -9829,7 +10379,7 @@
     8702
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra a mão apertando; a frase fala da borrachinha de cabelo"
   },
   {
    "palavra": "sorvete",
@@ -9844,7 +10394,39 @@
     35209
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra pessoa com apito; a frase fala do apito dos navios"
+  },
+  {
+   "palavra": "sozinho",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 2,
+   "frases": [
+    "O fecho do estojo se fecha sozinho quando as duas partes chegam perto.",
+    "Os clipes sobem sozinhos e grudam na ponta da chave de fenda imantada."
+   ],
+   "candidatos": [
+    7253,
+    39247
+   ],
+   "proposta": 0,
+   "porque": "Mostra encostar uma tábua na parede; a frase fala de pôr o prato na mesa"
+  },
+  {
+   "palavra": "suado",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 2,
+   "frases": [
+    "tirar a roupa suada",
+    "Trocar a roupa suada cuida do corpo."
+   ],
+   "candidatos": [
+    8469,
+    32125
+   ],
+   "proposta": 0,
+   "porque": "Mostra uma pessoa suando; aqui é a roupa"
   },
   {
    "palavra": "suco de uva",
@@ -9891,20 +10473,16 @@
    "porque": ""
   },
   {
-   "palavra": "tomar",
-   "classe": "verbo",
+   "palavra": "tigre",
+   "classe": "substantivo",
    "grupo": 2,
    "usos": 2,
    "frases": [
-    "tomada com protetor",
-    "O beija-flor toma néctar das flores e também come mosquitinhos."
+    "tigre",
+    "O tigre caça outros animais."
    ],
    "candidatos": [
-    6061,
-    2276,
-    4606,
-    29716,
-    32773
+    2590
    ],
    "proposta": 0,
    "porque": ""
@@ -9944,7 +10522,7 @@
     32650
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra bateria de banda; a da escola de samba é um grupo de tambores"
   },
   {
    "palavra": "trabalhar",
@@ -9977,7 +10555,7 @@
     2600
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Não parece biscoito; parece uma batata"
   },
   {
    "palavra": "travesseiro",
@@ -9990,6 +10568,21 @@
    ],
    "candidatos": [
     2250
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "tubarão",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 2,
+   "frases": [
+    "tubarão",
+    "O tubarão come peixes e outros animais do mar."
+   ],
+   "candidatos": [
+    2589
    ],
    "proposta": 0,
    "porque": ""
@@ -10058,7 +10651,7 @@
     4945
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "As figuras mostram uma pessoa calma; a frase fala de noite calma"
   },
   {
    "palavra": "urso",
@@ -10087,6 +10680,21 @@
    ],
    "candidatos": [
     8714
+   ],
+   "proposta": 0,
+   "porque": "Mostra calçar sapato; a frase fala de pôr piso na praça"
+  },
+  {
+   "palavra": "vestido",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 2,
+   "frases": [
+    "vestido",
+    "O vestido é de pano."
+   ],
+   "candidatos": [
+    2613
    ],
    "proposta": 0,
    "porque": ""
@@ -10164,7 +10772,7 @@
     2324
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra pôr uma cerca; a frase fala de ilha com água em volta"
   },
   {
    "palavra": "áfrica",
@@ -10209,7 +10817,7 @@
     28275
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra compor música; a frase fala do composto (adubo) da horta"
   },
   {
    "palavra": "ônibus",
@@ -10244,21 +10852,6 @@
    "porque": ""
   },
   {
-   "palavra": "afundar",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 1,
-   "frases": [
-    "A mola do colchão afunda quando a gente deita e sobe quando levanta."
-   ],
-   "candidatos": [
-    7133,
-    38904
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "alface",
    "classe": "substantivo",
    "grupo": 2,
@@ -10288,7 +10881,7 @@
     38057
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra a costa do mar; a frase fala das costas do corpo"
   },
   {
    "palavra": "ambulância",
@@ -10326,39 +10919,20 @@
    "porque": ""
   },
   {
-   "palavra": "andar",
-   "classe": "substantivo",
+   "palavra": "apertado",
+   "classe": "adjetivo",
    "grupo": 2,
    "usos": 1,
    "frases": [
-    "andar de barco no lago"
+    "A esponja apertada na mão incha de novo ao ser solta."
    ],
    "candidatos": [
-    11343,
-    37864
+    31052,
+    31053,
+    31054
    ],
    "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "apertar",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 1,
-   "frases": [
-    "A borrachinha de cabelo fica larga para passar no rabo de cavalo e logo aperta de novo."
-   ],
-   "candidatos": [
-    5552,
-    7222,
-    11180,
-    26354,
-    32866,
-    37858,
-    38694
-   ],
-   "proposta": 0,
-   "porque": ""
+   "porque": "Mostra sapato apertado; aqui é uma esponja"
   },
   {
    "palavra": "apitar",
@@ -10391,7 +10965,7 @@
     39437
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra prateleira com caixas; a frase fala de depósito de sucata, com carros velhos"
   },
   {
    "palavra": "apontar",
@@ -10436,7 +11010,7 @@
     39450
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os dias da semana estão com as letras em espanhol"
   },
   {
    "palavra": "azeitona",
@@ -10465,7 +11039,7 @@
     2268
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra enrolar um papel e fazer bolinhas; a frase fala de enrolar o bebê na manta"
   },
   {
    "palavra": "banco",
@@ -10566,7 +11140,7 @@
     32568
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra esteira de correr e apoio de panela; a frase fala da esteira da reciclagem"
   },
   {
    "palavra": "cabo da panela",
@@ -10606,21 +11180,6 @@
    ],
    "candidatos": [
     7054
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "calma",
-   "classe": "adjetivo",
-   "grupo": 2,
-   "usos": 1,
-   "frases": [
-    "deserto numa noite calma"
-   ],
-   "candidatos": [
-    31310,
-    38931
    ],
    "proposta": 0,
    "porque": ""
@@ -10696,7 +11255,7 @@
     26152
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra garra de bicho; a frase fala da garra do guindaste"
   },
   {
    "palavra": "casca de ovo",
@@ -10708,21 +11267,6 @@
    ],
    "candidatos": [
     6966
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "cebola",
-   "classe": "substantivo",
-   "grupo": 2,
-   "usos": 1,
-   "frases": [
-    "tábua para picar a cebola"
-   ],
-   "candidatos": [
-    2323,
-    35157
    ],
    "proposta": 0,
    "porque": ""
@@ -10773,15 +11317,18 @@
    "porque": ""
   },
   {
-   "palavra": "compor",
+   "palavra": "colar",
    "classe": "verbo",
    "grupo": 2,
    "usos": 1,
    "frases": [
-    "composto da horta"
+    "colado na caixa de som do show"
    ],
    "candidatos": [
-    9201
+    2511,
+    7036,
+    24757,
+    24828
    ],
    "proposta": 0,
    "porque": ""
@@ -10829,10 +11376,10 @@
     16315
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra pessoa que joga bola; na frase é o arco que lança a flecha"
   },
   {
-   "palavra": "costa",
+   "palavra": "costas",
    "classe": "substantivo",
    "grupo": 2,
    "usos": 1,
@@ -10840,10 +11387,11 @@
     "almofada para encostar as costas"
    ],
    "candidatos": [
+    2748,
     30518,
     8007
    ],
-   "proposta": 0,
+   "proposta": 2748,
    "porque": ""
   },
   {
@@ -10918,7 +11466,7 @@
     26511
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Mostra tirar o prato da mesa, não limpar a mesa"
   },
   {
    "palavra": "descalçar",
@@ -10977,6 +11525,20 @@
    "porque": ""
   },
   {
+   "palavra": "encharcado",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 1,
+   "frases": [
+    "terra encharcada"
+   ],
+   "candidatos": [
+    4697
+   ],
+   "proposta": 0,
+   "porque": "Mostra roupa; aqui é a terra"
+  },
+  {
    "palavra": "enrolar",
    "classe": "verbo",
    "grupo": 2,
@@ -10992,6 +11554,20 @@
    "porque": ""
   },
   {
+   "palavra": "ensolarado",
+   "classe": "adjetivo",
+   "grupo": 2,
+   "usos": 1,
+   "frases": [
+    "dia ensolarado"
+   ],
+   "candidatos": [
+    2796
+   ],
+   "proposta": 2796,
+   "porque": ""
+  },
+  {
    "palavra": "escapamento",
    "classe": "substantivo",
    "grupo": 2,
@@ -11003,7 +11579,7 @@
     10338
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "\"meias\" deve ser a roupa do pé (linha 965), e o desenho mostra metade"
   },
   {
    "palavra": "escovar as unhas",
@@ -11076,7 +11652,7 @@
     38710
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "A frase fala de bola murcha, e o desenho mostra planta murcha"
   },
   {
    "palavra": "fio dental",
@@ -11090,7 +11666,7 @@
     9144
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho não mostra o sentido de \"nem\""
   },
   {
    "palavra": "formigueiro",
@@ -11149,7 +11725,7 @@
     15451
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho é a ferramenta de pedreiro, não a curva de nível no terreno"
   },
   {
    "palavra": "futebol",
@@ -11198,7 +11774,7 @@
     27787
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Aqui \"pau\" é a madeira da colher, e o desenho mostra uma vara"
   },
   {
    "palavra": "gol",
@@ -11226,7 +11802,7 @@
     11214
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho é um gesto de elogio, não uma forma perfeita"
   },
   {
    "palavra": "irrigar",
@@ -11256,7 +11832,7 @@
     37689
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Aqui picar é cortar em pedacinhos, e os desenhos mostram furar ou picada"
   },
   {
    "palavra": "jogar areia",
@@ -11352,7 +11928,7 @@
     34824
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho é de comida, e a frase fala de porções de terra"
   },
   {
    "palavra": "lavar a roupa",
@@ -11390,6 +11966,20 @@
    "porque": ""
   },
   {
+   "palavra": "limonada",
+   "classe": "substantivo",
+   "grupo": 2,
+   "usos": 1,
+   "frases": [
+    "limonada"
+   ],
+   "candidatos": [
+    6551
+   ],
+   "proposta": 0,
+   "porque": "O desenho mostra polícia prendendo ladrão, não passarinho na gaiola"
+  },
+  {
    "palavra": "limpar a janela",
    "classe": "expressão",
    "grupo": 2,
@@ -11403,7 +11993,7 @@
     37811
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra fábrica, e a frase fala de produzir luz"
   },
   {
    "palavra": "limpar a mesa",
@@ -11503,7 +12093,7 @@
     13645
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho é sal de cozinha, não os sais minerais do solo"
   },
   {
    "palavra": "medir a temperatura",
@@ -11519,34 +12109,6 @@
     36854,
     36973,
     38752
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "meio",
-   "classe": "adjetivo",
-   "grupo": 2,
-   "usos": 1,
-   "frases": [
-    "meias"
-   ],
-   "candidatos": [
-    19570
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "minhoca",
-   "classe": "substantivo",
-   "grupo": 2,
-   "usos": 1,
-   "frases": [
-    "húmus de minhoca"
-   ],
-   "candidatos": [
-    2935
    ],
    "proposta": 0,
    "porque": ""
@@ -11589,20 +12151,6 @@
    ],
    "candidatos": [
     37678
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "murcha",
-   "classe": "adjetivo",
-   "grupo": 2,
-   "usos": 1,
-   "frases": [
-    "A bola murcha um pouco ao bater no chão e pula de novo."
-   ],
-   "candidatos": [
-    11310
    ],
    "proposta": 0,
    "porque": ""
@@ -11661,7 +12209,7 @@
     5527
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Deve ser o verme (linha 998), e os desenhos mostram pessoa sozinha"
   },
   {
    "palavra": "nível",
@@ -11691,7 +12239,7 @@
     32424
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho é soro na veia, e a frase fala de soro caseiro, de beber"
   },
   {
    "palavra": "passar pomada",
@@ -11705,7 +12253,7 @@
     38585
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Aqui \"sozinho\" é sem ajuda, e os desenhos mostram pessoa sem companhia"
   },
   {
    "palavra": "pau",
@@ -11745,22 +12293,6 @@
    ],
    "candidatos": [
     38006
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "pescar",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 1,
-   "frases": [
-    "pescar demais no rio"
-   ],
-   "candidatos": [
-    4718,
-    6592,
-    11339
    ],
    "proposta": 0,
    "porque": ""
@@ -11953,7 +12485,7 @@
     5429
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "\"vestido\" deve ser a roupa (linha 1014), e o desenho mostra alguém se vestindo"
   },
   {
    "palavra": "reciclagem",
@@ -11965,26 +12497,6 @@
    ],
    "candidatos": [
     8205
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "reciclar",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 1,
-   "frases": [
-    "reciclar latas"
-   ],
-   "candidatos": [
-    8205,
-    27210,
-    27212,
-    27214,
-    27216,
-    27208,
-    38206
    ],
    "proposta": 0,
    "porque": ""
@@ -12097,7 +12609,7 @@
     8104
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Verbo sem desenho que ajude; o desenho mostra pegar uma peça"
   },
   {
    "palavra": "secador de cabelo",
@@ -12143,22 +12655,7 @@
     24412
    ],
    "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "solitária",
-   "classe": "adjetivo",
-   "grupo": 2,
-   "usos": 1,
-   "frases": [
-    "solitária"
-   ],
-   "candidatos": [
-    7253,
-    39247
-   ],
-   "proposta": 0,
-   "porque": ""
+   "porque": "Verbo sem desenho que ajude"
   },
   {
    "palavra": "sombra",
@@ -12172,7 +12669,7 @@
     6649
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: folha de papel e folha de planta"
   },
   {
    "palavra": "soro",
@@ -12184,21 +12681,6 @@
    ],
    "candidatos": [
     5927
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "sozinho",
-   "classe": "adjetivo",
-   "grupo": 2,
-   "usos": 1,
-   "frases": [
-    "O fecho do estojo se fecha sozinho quando as duas partes chegam perto."
-   ],
-   "candidatos": [
-    7253,
-    39247
    ],
    "proposta": 0,
    "porque": ""
@@ -12245,7 +12727,7 @@
     9923
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: abrir passagem e o caminho da chuva; o desenho é uma estrada"
   },
   {
    "palavra": "tambores",
@@ -12263,6 +12745,21 @@
     36670
    ],
    "proposta": 0,
+   "porque": "Verbo sem desenho que ajude"
+  },
+  {
+   "palavra": "tampar",
+   "classe": "verbo",
+   "grupo": 2,
+   "usos": 1,
+   "frases": [
+    "caixa de sapato tampada de dia"
+   ],
+   "candidatos": [
+    7264,
+    39448
+   ],
+   "proposta": 7264,
    "porque": ""
   },
   {
@@ -12294,7 +12791,7 @@
     15923
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: fio dental, fio de pano e fio elétrico"
   },
   {
    "palavra": "tingir",
@@ -12328,7 +12825,7 @@
     37421
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra pessoa chegando, e as frases falam da luz"
   },
   {
    "palavra": "torradeira",
@@ -12356,7 +12853,7 @@
     7285
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: tombar e se transformar"
   },
   {
    "palavra": "trilha",
@@ -12370,7 +12867,7 @@
     38976
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Aqui conduzir é passar o calor, e os desenhos mostram dirigir ou reger"
   },
   {
    "palavra": "trânsito",
@@ -12385,7 +12882,7 @@
     23929
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Em \"foi impresso\" é o verbo ser, e os desenhos mostram pessoa andando"
   },
   {
    "palavra": "tábua de cortar",
@@ -12434,20 +12931,6 @@
    "porque": ""
   },
   {
-   "palavra": "vestir",
-   "classe": "verbo",
-   "grupo": 2,
-   "usos": 1,
-   "frases": [
-    "vestido"
-   ],
-   "candidatos": [
-    2781
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "vitrais",
    "classe": "substantivo",
    "grupo": 2,
@@ -12459,7 +12942,7 @@
     36954
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Aqui mexer é lidar com o fogo, e o desenho mostra mover a mão"
   },
   {
    "palavra": "vovô",
@@ -12532,7 +13015,7 @@
     3105
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Aqui borracha é o material, e o desenho mostra a de apagar"
   },
   {
    "palavra": "terra",
@@ -12571,7 +13054,7 @@
    "palavra": "plástico",
    "classe": "substantivo",
    "grupo": 3,
-   "usos": 41,
+   "usos": 42,
    "frases": [
     "O plástico da garrafa deixa ver quanto suco tem.",
     "O saquinho de plástico deixa ver as balas.",
@@ -12581,6 +13064,24 @@
     10288
    ],
    "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "ovo",
+   "classe": "substantivo",
+   "grupo": 3,
+   "usos": 40,
+   "frases": [
+    "O quati come frutas, ovos e insetos.",
+    "nasce de ovo",
+    "Ovíparo: a mãe põe o ovo fora do corpo, e o filhote sai do ovo."
+   ],
+   "candidatos": [
+    2427,
+    34039,
+    38868
+   ],
+   "proposta": 2427,
    "porque": ""
   },
   {
@@ -12600,13 +13101,13 @@
     17022
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra só corte de faca com sangue, forte e estreito para as frases"
   },
   {
    "palavra": "ser",
    "classe": "verbo",
    "grupo": 3,
-   "usos": 33,
+   "usos": 34,
    "frases": [
     "O machado precisa ser duro para cortar a lenha.",
     "A pá precisa ser dura para cavar a terra.",
@@ -12722,23 +13223,6 @@
    "porque": ""
   },
   {
-   "palavra": "limpa",
-   "classe": "adjetivo",
-   "grupo": 3,
-   "usos": 22,
-   "frases": [
-    "Roupa limpa cuida do corpo.",
-    "Assoar o nariz limpa o nariz.",
-    "Lavar o carro não limpa o corpo de ninguém."
-   ],
-   "candidatos": [
-    26172,
-    4680
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "tirar",
    "classe": "verbo",
    "grupo": 3,
@@ -12757,7 +13241,7 @@
     39450
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra mãos mexendo numa bola, e as frases falam do que a planta usa"
   },
   {
    "palavra": "fio",
@@ -12902,23 +13386,23 @@
     36321
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra uma estrada, e as frases dizem que a coisa não muda"
   },
   {
-   "palavra": "areia",
-   "classe": "substantivo",
+   "palavra": "adulto",
+   "classe": "adjetivo",
    "grupo": 3,
    "usos": 14,
    "frases": [
-    "O sal da areia seca as raízes.",
-    "O grão de areia arranha o olho.",
-    "praia de areia branca às duas da tarde"
+    "Fósforo aceso queima. Fogo é com adulto.",
+    "A chama da lamparina queima. Fogo é com adulto.",
+    "O papel vira cinza. Quem mexe com fogo é sempre um adulto."
    ],
    "candidatos": [
-    4565
+    6886
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra comida cozida, e as frases falam de barro cozido"
   },
   {
    "palavra": "escorrer",
@@ -12953,7 +13437,7 @@
     27371
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram pessoa sem força, e as frases falam de luz e som fracos"
   },
   {
    "palavra": "parte",
@@ -12992,7 +13476,7 @@
     29674
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: peça de aparelho e peça de teatro"
   },
   {
    "palavra": "fora",
@@ -13025,7 +13509,7 @@
     26915
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram pessoa ganhando algo na mão, e as frases falam de receber luz"
   },
   {
    "palavra": "borracha",
@@ -13065,7 +13549,44 @@
     39429
    ],
    "proposta": 0,
+   "porque": "O desenho mostra água com açúcar, e água doce é a água sem sal dos rios"
+  },
+  {
+   "palavra": "fruta",
+   "classe": "substantivo",
+   "grupo": 3,
+   "usos": 11,
+   "frases": [
+    "É resto de fruta.",
+    "O urso come frutas, mel e peixes.",
+    "O quati come frutas, ovos e insetos."
+   ],
+   "candidatos": [
+    28339,
+    4653
+   ],
+   "proposta": 0,
    "porque": ""
+  },
+  {
+   "palavra": "segurar",
+   "classe": "verbo",
+   "grupo": 3,
+   "usos": 11,
+   "frases": [
+    "O balde segura o leite sem vazar.",
+    "A bacia segura a água do banho sem vazar.",
+    "A cuia segura o chá sem vazar."
+   ],
+   "candidatos": [
+    6888,
+    32761,
+    4606,
+    38011,
+    39414
+   ],
+   "proposta": 0,
+   "porque": "Mostra uma mão segurando; aqui é o balde que segura o leite"
   },
   {
    "palavra": "casa",
@@ -13099,24 +13620,7 @@
     31191
    ],
    "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "fruta",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 10,
-   "frases": [
-    "É resto de fruta.",
-    "O urso come frutas, mel e peixes.",
-    "O quati come frutas, ovos e insetos."
-   ],
-   "candidatos": [
-    28339,
-    4653
-   ],
-   "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: pessoa correndo e rio correndo"
   },
   {
    "palavra": "machucar",
@@ -13132,7 +13636,7 @@
     39428
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Aqui é encher de som, e os desenhos mostram encher de água ou de ar"
   },
   {
    "palavra": "sujeira",
@@ -13146,6 +13650,25 @@
    ],
    "candidatos": [
     8700
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "cobrir",
+   "classe": "verbo",
+   "grupo": 3,
+   "usos": 9,
+   "frases": [
+    "O óleo cobre as raízes e faz mal.",
+    "Toda a água que cobre a Terra é boa para beber.",
+    "As florestas cobrem menos da metade da terra firme."
+   ],
+   "candidatos": [
+    7265,
+    26024,
+    34465,
+    34459
    ],
    "proposta": 0,
    "porque": ""
@@ -13203,7 +13726,7 @@
     39022
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram pessoa chegando, e as frases falam de onde vem a luz ou a doença"
   },
   {
    "palavra": "alimento",
@@ -13220,6 +13743,26 @@
    ],
    "proposta": 0,
    "porque": ""
+  },
+  {
+   "palavra": "caçar",
+   "classe": "verbo",
+   "grupo": 3,
+   "usos": 8,
+   "frases": [
+    "A onça caça outros animais.",
+    "A coruja caça ratos e insetos.",
+    "O falcão caça aves e outros bichos pequenos."
+   ],
+   "candidatos": [
+    8533,
+    34993,
+    34999,
+    38590,
+    39191
+   ],
+   "proposta": 0,
+   "porque": "Uma é de dinossauro com sangue; as outras, de gente caçando"
   },
   {
    "palavra": "criança",
@@ -13239,25 +13782,6 @@
    "porque": ""
   },
   {
-   "palavra": "misturar",
-   "classe": "verbo",
-   "grupo": 3,
-   "usos": 8,
-   "frases": [
-    "Café e leite misturados.",
-    "Água, sal e açúcar misturados.",
-    "Água, suco de limão e açúcar misturados."
-   ],
-   "candidatos": [
-    5515,
-    5924,
-    5981,
-    7162
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "usar",
    "classe": "verbo",
    "grupo": 3,
@@ -13269,25 +13793,6 @@
    ],
    "candidatos": [
     15485
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "cobrir",
-   "classe": "verbo",
-   "grupo": 3,
-   "usos": 7,
-   "frases": [
-    "O óleo cobre as raízes e faz mal.",
-    "Toda a água que cobre a Terra é boa para beber.",
-    "O gelo cobre só os polos e o alto de montanhas."
-   ],
-   "candidatos": [
-    7265,
-    26024,
-    34465,
-    34459
    ],
    "proposta": 0,
    "porque": ""
@@ -13323,7 +13828,7 @@
     39069
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra pessoa bondosa, e as frases falam de luz e água boas"
   },
   {
    "palavra": "grande",
@@ -13375,27 +13880,7 @@
     2953
    ],
    "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "caçar",
-   "classe": "verbo",
-   "grupo": 3,
-   "usos": 6,
-   "frases": [
-    "A onça caça outros animais.",
-    "A coruja caça ratos e insetos.",
-    "O falcão caça aves e outros bichos pequenos."
-   ],
-   "candidatos": [
-    8533,
-    34993,
-    34999,
-    38590,
-    39191
-   ],
-   "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram devolver livro ou bolsa, e as frases falam da água que volta ao ar"
   },
   {
    "palavra": "continuar",
@@ -13511,7 +13996,7 @@
     38750
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram a mão segurando, e as frases falam de raízes e óculos que seguram"
   },
   {
    "palavra": "receber",
@@ -13527,23 +14012,6 @@
     17042,
     17044,
     39677
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "tábua",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 6,
-   "frases": [
-    "A tábua é dura para a faca não furar.",
-    "mesa de tábuas",
-    "O caixote é feito de tábuas."
-   ],
-   "candidatos": [
-    6143,
-    9090
    ],
    "proposta": 0,
    "porque": ""
@@ -13579,6 +14047,22 @@
    ],
    "proposta": 0,
    "porque": ""
+  },
+  {
+   "palavra": "argila",
+   "classe": "substantivo",
+   "grupo": 3,
+   "usos": 5,
+   "frases": [
+    "O solo tem areia, argila, restos de plantas e de bichos.",
+    "A terra tem areia, argila, água, ar e restos de plantas.",
+    "A ponta do lápis é pó de grafite misturado com argila."
+   ],
+   "candidatos": [
+    5908
+   ],
+   "proposta": 0,
+   "porque": "Os desenhos mostram vela, computador ou botão em inglês, e as frases falam de lâmpada"
   },
   {
    "palavra": "caderno",
@@ -13656,6 +14140,23 @@
    "porque": ""
   },
   {
+   "palavra": "esquentar",
+   "classe": "verbo",
+   "grupo": 3,
+   "usos": 5,
+   "frases": [
+    "A rocha esquenta, mas continua rocha.",
+    "O vidro esquenta, mas continua vidro.",
+    "A colher de metal esquentou no café; a de pau ficou fria."
+   ],
+   "candidatos": [
+    8520,
+    38711
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
    "palavra": "faca",
    "classe": "substantivo",
    "grupo": 3,
@@ -13689,24 +14190,7 @@
    "porque": ""
   },
   {
-   "palavra": "mata",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 5,
-   "frases": [
-    "À noite, na mata, quase não há luz.",
-    "Nas fotos de satélite, as matas aparecem verdes.",
-    "queimar a mata"
-   ],
-   "candidatos": [
-    2666,
-    3385
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "seca",
+   "palavra": "seco",
    "classe": "adjetivo",
    "grupo": 3,
    "usos": 5,
@@ -13719,8 +14203,8 @@
     25437,
     4741
    ],
-   "proposta": 0,
-   "porque": ""
+   "proposta": 25437,
+   "porque": "Dúvida: mostra roupa seca; as frases falam de cimento, pão e planta"
   },
   {
    "palavra": "vir",
@@ -13789,6 +14273,29 @@
    ],
    "candidatos": [
     5375
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "andar",
+   "classe": "verbo",
+   "grupo": 3,
+   "usos": 4,
+   "frases": [
+    "O veleiro anda com o vento, sem motor.",
+    "andar de barco no lago",
+    "andar na grama do parque"
+   ],
+   "candidatos": [
+    6044,
+    2432,
+    3251,
+    16461,
+    31917,
+    32214,
+    32908,
+    37685
    ],
    "proposta": 0,
    "porque": ""
@@ -13914,6 +14421,23 @@
    "porque": ""
   },
   {
+   "palavra": "longe",
+   "classe": "adjetivo",
+   "grupo": 3,
+   "usos": 4,
+   "frases": [
+    "Na praia vazia só se ouve o mar ao longe.",
+    "Longe dos carros, o pasto fica quieto.",
+    "A lâmpada do farol é forte para os barcos verem de longe."
+   ],
+   "candidatos": [
+    30385,
+    36759
+   ],
+   "proposta": 0,
+   "porque": "Aqui é \"em vez de\", e o desenho mostra a vez numa fila"
+  },
+  {
    "palavra": "louça",
    "classe": "substantivo",
    "grupo": 3,
@@ -13943,7 +14467,7 @@
     9927
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram pessoa dando meia-volta, e as frases falam de voltar à forma ou ao céu"
   },
   {
    "palavra": "mesmo",
@@ -13976,7 +14500,7 @@
     2479
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra criança riscando o papel da outra, e as frases falam da luz e dos animais"
   },
   {
    "palavra": "raízes",
@@ -13995,26 +14519,6 @@
    "porque": ""
   },
   {
-   "palavra": "segurar",
-   "classe": "verbo",
-   "grupo": 3,
-   "usos": 4,
-   "frases": [
-    "Os óculos de proteção seguram faíscas e lascas.",
-    "As raízes seguram a água no solo e as folhas devolvem água ao ar.",
-    "As plantas do telhado seguram a água e a devolvem ao ar."
-   ],
-   "candidatos": [
-    6888,
-    32761,
-    4606,
-    38011,
-    39414
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "tempo",
    "classe": "substantivo",
    "grupo": 3,
@@ -14028,24 +14532,7 @@
     22631
    ],
    "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "tomada",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 4,
-   "frases": [
-    "A eletricidade da tomada passa pelo corpo.",
-    "O protetor tapa os furinhos da tomada.",
-    "a tomada"
-   ],
-   "candidatos": [
-    2373,
-    32888
-   ],
-   "proposta": 0,
-   "porque": ""
+   "porque": "Sentidos diferentes: roupa de baixo e falar baixo; os desenhos mostram pessoa baixa"
   },
   {
    "palavra": "unha",
@@ -14082,62 +14569,6 @@
    "porque": ""
   },
   {
-   "palavra": "almofada",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 3,
-   "frases": [
-    "A almofada é fofa para encostar.",
-    "lavar a almofada",
-    "É a almofada que fica limpa."
-   ],
-   "candidatos": [
-    2250,
-    3264
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "andar",
-   "classe": "verbo",
-   "grupo": 3,
-   "usos": 3,
-   "frases": [
-    "O veleiro anda com o vento, sem motor.",
-    "andar na grama do parque",
-    "Andar na grama não muda o caminho da água."
-   ],
-   "candidatos": [
-    6044,
-    2432,
-    3251,
-    16461,
-    31917,
-    32214,
-    32908,
-    37685
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "argila",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 3,
-   "frases": [
-    "A ponta do lápis é pó de grafite misturado com argila.",
-    "argila no forno",
-    "A argila assada fica dura."
-   ],
-   "candidatos": [
-    5908
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "curto",
    "classe": "adjetivo",
    "grupo": 3,
@@ -14168,7 +14599,7 @@
     4676
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "A palavra certa das frases é cobrir, e o desenho mostra cobrar dinheiro"
   },
   {
    "palavra": "dormir",
@@ -14222,6 +14653,23 @@
     5953
    ],
    "proposta": 0,
+   "porque": "Dúvida: é escova de cabelo; pode ser a de dentes"
+  },
+  {
+   "palavra": "juntar",
+   "classe": "verbo",
+   "grupo": 3,
+   "usos": 3,
+   "frases": [
+    "Unha curta junta menos sujeira.",
+    "Unha do pé curta junta menos sujeira.",
+    "O binóculo junta ainda mais a luz do Sol e queima o olho."
+   ],
+   "candidatos": [
+    26817,
+    26818
+   ],
+   "proposta": 26818,
    "porque": ""
   },
   {
@@ -14275,18 +14723,17 @@
    "porque": ""
   },
   {
-   "palavra": "molhada",
-   "classe": "adjetivo",
+   "palavra": "mel",
+   "classe": "substantivo",
    "grupo": 3,
    "usos": 3,
    "frases": [
-    "A tesoura de ferro enferruja se ficar molhada.",
-    "A lâmina de ferro enferruja se ficar molhada.",
-    "A linha, ainda mais molhada, pode conduzir a corrente do fio até a mão."
+    "O urso come frutas, mel e peixes.",
+    "mel puro",
+    "O mel tem água e vários açúcares."
    ],
    "candidatos": [
-    25253,
-    6149
+    2911
    ],
    "proposta": 0,
    "porque": ""
@@ -14355,7 +14802,7 @@
     4720
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "A frase parece falar da linha da pipa, e o desenho é um risco"
   },
   {
    "palavra": "pisar",
@@ -14401,23 +14848,6 @@
    ],
    "candidatos": [
     20115
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "telhado",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 3,
-   "frases": [
-    "O telhado não deixa a chuva entrar na casa.",
-    "luz que passa pelo telhado de vidro",
-    "As plantas do telhado seguram a água e a devolvem ao ar."
-   ],
-   "candidatos": [
-    2584,
-    25879
    ],
    "proposta": 0,
    "porque": ""
@@ -14489,6 +14919,21 @@
     8188
    ],
    "proposta": 0,
+   "porque": "Os desenhos mostram proteger pessoas, e as frases falam de protetor de ouvido"
+  },
+  {
+   "palavra": "arder",
+   "classe": "verbo",
+   "grupo": 3,
+   "usos": 2,
+   "frases": [
+    "O produto pode espirrar no olho e arder.",
+    "A fumaça arde e irrita os olhos."
+   ],
+   "candidatos": [
+    36155
+   ],
+   "proposta": 0,
    "porque": ""
   },
   {
@@ -14504,7 +14949,7 @@
     28459
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram pessoa se vendo no reflexo, e as frases falam de refletir a luz"
   },
   {
    "palavra": "ave",
@@ -14570,7 +15015,7 @@
     32568
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Aqui achar é pensar errado, e os desenhos têm sinais do espanhol"
   },
   {
    "palavra": "buzinar",
@@ -14588,18 +15033,19 @@
    "porque": ""
   },
   {
-   "palavra": "cobrar",
+   "palavra": "calar",
    "classe": "verbo",
    "grupo": 3,
    "usos": 2,
    "frases": [
-    "As florestas cobrem menos da metade da terra firme.",
-    "Prédios e ruas cobrem o chão e a água escorre."
+    "Na prova todos ficam calados.",
+    "Na reza todos ficam calados."
    ],
    "candidatos": [
-    15986
+    11688,
+    25453
    ],
-   "proposta": 0,
+   "proposta": 25453,
    "porque": ""
   },
   {
@@ -14615,22 +15061,7 @@
     10224
    ],
    "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "colher",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 2,
-   "frases": [
-    "O metal da colher leva a eletricidade para a mão.",
-    "A colher de metal esquentou no café; a de pau ficou fria."
-   ],
-   "candidatos": [
-    2362
-   ],
-   "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram dar comida a pessoa ou bicho, e a frase fala da planta"
   },
   {
    "palavra": "dente",
@@ -14663,6 +15094,28 @@
     36381
    ],
    "proposta": 0,
+   "porque": "O desenho mostra fogo, e a frase fala do olho que arde"
+  },
+  {
+   "palavra": "doente",
+   "classe": "adjetivo",
+   "grupo": 3,
+   "usos": 2,
+   "frases": [
+    "No hospital se faz silêncio para os doentes descansarem.",
+    "A raiva é causada por um vírus, que passa pela mordida de animais doentes."
+   ],
+   "candidatos": [
+    7040,
+    3308,
+    8558,
+    28741,
+    28742,
+    32296,
+    38481,
+    39142
+   ],
+   "proposta": 0,
    "porque": ""
   },
   {
@@ -14678,7 +15131,7 @@
     7084
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram pessoa coçando ou raspando, e a frase fala de areia no olho"
   },
   {
    "palavra": "flor",
@@ -14694,7 +15147,7 @@
     3102
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra consertar óculos, e a frase fala de cabelo arrumado"
   },
   {
    "palavra": "folha de papel",
@@ -14709,7 +15162,7 @@
     8349
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra plateia de reunião, e a frase fala de ver a previsão do tempo"
   },
   {
    "palavra": "fósforo",
@@ -14771,7 +15224,7 @@
     5367
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos são blocos de montar, e a frase fala de bloco de carnaval"
   },
   {
    "palavra": "linha",
@@ -14786,7 +15239,7 @@
     4684
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra cano entupido, e a frase fala de bloquear a luz"
   },
   {
    "palavra": "lâmina",
@@ -14804,20 +15257,18 @@
    "porque": ""
   },
   {
-   "palavra": "machado",
-   "classe": "substantivo",
+   "palavra": "mamífero",
+   "classe": "adjetivo",
    "grupo": 3,
    "usos": 2,
    "frases": [
-    "O machado precisa ser duro para cortar a lenha.",
-    "machado molhado"
+    "O ornitorrinco é um mamífero que põe ovos.",
+    "O morcego é um mamífero: o filhote cresce dentro da mãe."
    ],
    "candidatos": [
-    6519,
-    32610,
-    32611
+    7777
    ],
-   "proposta": 0,
+   "proposta": 7777,
    "porque": ""
   },
   {
@@ -14831,21 +15282,6 @@
    ],
    "candidatos": [
     6148
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "mineral",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 2,
-   "frases": [
-    "O granito tem grãos de vários minerais.",
-    "Grãos de vários minerais e pedacinhos de conchas."
-   ],
-   "candidatos": [
-    26224
    ],
    "proposta": 0,
    "porque": ""
@@ -15043,6 +15479,20 @@
    "porque": ""
   },
   {
+   "palavra": "apagadas",
+   "classe": "adjetivo",
+   "grupo": 3,
+   "usos": 1,
+   "frases": [
+    "As luzes ficam apagadas para ver as estrelas no teto."
+   ],
+   "candidatos": [
+    8252
+   ],
+   "proposta": 0,
+   "porque": "Os desenhos mostram fábrica ou dar mamadeira, e a frase fala de mosquitos que nascem na água"
+  },
+  {
    "palavra": "aparelho",
    "classe": "substantivo",
    "grupo": 3,
@@ -15052,20 +15502,6 @@
    ],
    "candidatos": [
     13030
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "arder",
-   "classe": "verbo",
-   "grupo": 3,
-   "usos": 1,
-   "frases": [
-    "O produto pode espirrar no olho e arder."
-   ],
-   "candidatos": [
-    36155
    ],
    "proposta": 0,
    "porque": ""
@@ -15143,7 +15579,7 @@
     20385
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram pessoa pensando ou se abraçando, e a frase fala de oceanos que se juntam"
   },
   {
    "palavra": "atrás",
@@ -15158,7 +15594,7 @@
     7818
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho é só uma letra E numa estrela, não mostra energia elétrica"
   },
   {
    "palavra": "balear",
@@ -15172,7 +15608,7 @@
     2268
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho parece mostrar o enterro de um corpo, e a frase fala dos ovos da tartaruga"
   },
   {
    "palavra": "bloco",
@@ -15187,7 +15623,7 @@
     8508
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Aqui espirrar é o líquido saltar, e os desenhos mostram pessoa com espirro"
   },
   {
    "palavra": "bloquear",
@@ -15249,7 +15685,7 @@
     25920
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho parece fogo de artifício, e a frase fala de faísca de ferramenta"
   },
   {
    "palavra": "cansar",
@@ -15344,7 +15780,7 @@
     2336
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram vencer corrida ou jogo, e a frase fala do ovo que ganha ar"
   },
   {
    "palavra": "começar",
@@ -15358,7 +15794,7 @@
     5431
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra gordura da barriga, e a frase fala da gordura do leite"
   },
   {
    "palavra": "composto",
@@ -15401,7 +15837,7 @@
     36023
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra pessoa incomodando outra, e a frase fala dos olhos irritados"
   },
   {
    "palavra": "cozido",
@@ -15443,20 +15879,6 @@
    "candidatos": [
     11698,
     25026
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "dado",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 1,
-   "frases": [
-    "Este dado é de plástico."
-   ],
-   "candidatos": [
-    2731
    ],
    "proposta": 0,
    "porque": ""
@@ -15509,27 +15931,6 @@
    "porque": ""
   },
   {
-   "palavra": "doente",
-   "classe": "adjetivo",
-   "grupo": 3,
-   "usos": 1,
-   "frases": [
-    "A raiva é causada por um vírus, que passa pela mordida de animais doentes."
-   ],
-   "candidatos": [
-    7040,
-    3308,
-    8558,
-    28741,
-    28742,
-    32296,
-    38481,
-    39142
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "encontrar",
    "classe": "verbo",
    "grupo": 3,
@@ -15575,7 +15976,7 @@
     38072
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram botões em inglês ou mudança de casa"
   },
   {
    "palavra": "espirrar",
@@ -15680,7 +16081,7 @@
     2397
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra as palmas das mãos paradas, e a frase fala de bater palmas"
   },
   {
    "palavra": "formiga",
@@ -15742,7 +16143,7 @@
     38986
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Aqui é \"pega fogo\", e os desenhos mostram mão pegando coisas"
   },
   {
    "palavra": "gordura",
@@ -15756,7 +16157,7 @@
     26110
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram perder jogo, ônibus ou objeto, e a frase fala do ovo que perde água"
   },
   {
    "palavra": "grupo",
@@ -15784,7 +16185,7 @@
     7134
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho é um quadro, e a frase fala de pintura no rosto"
   },
   {
    "palavra": "irritar",
@@ -15812,7 +16213,7 @@
     10293
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho é um gesto das mãos, não mostra preparar comida"
   },
   {
    "palavra": "leoa",
@@ -15826,7 +16227,7 @@
     9065
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Aqui \"presa\" é a TV fixa na parede, e os desenhos mostram cadeia ou bicho caçado"
   },
   {
    "palavra": "limão",
@@ -15840,7 +16241,7 @@
     3022
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra fábrica de chocolate, e a frase fala de produto de limpeza"
   },
   {
    "palavra": "lâmpadas",
@@ -15917,21 +16318,6 @@
     37761,
     37762,
     39075
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "mudar",
-   "classe": "verbo",
-   "grupo": 3,
-   "usos": 1,
-   "frases": [
-    "As telhas de barro cozido não mudam com a chuva."
-   ],
-   "candidatos": [
-    38753,
-    38822
    ],
    "proposta": 0,
    "porque": ""
@@ -16259,34 +16645,6 @@
    "porque": ""
   },
   {
-   "palavra": "raposa",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 1,
-   "frases": [
-    "A raposa come frutas, insetos e bichos pequenos."
-   ],
-   "candidatos": [
-    2623
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "resfriado",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 1,
-   "frases": [
-    "O resfriado é causado por vírus."
-   ],
-   "candidatos": [
-    26384
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "rezar",
    "classe": "verbo",
    "grupo": 3,
@@ -16336,7 +16694,7 @@
     2811
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra a vida de uma pessoa, e a frase fala de seres vivos"
   },
   {
    "palavra": "rolar",
@@ -16381,7 +16739,7 @@
     10300
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Os desenhos mostram pássaro e avião, e a frase fala de pó no ar"
   },
   {
    "palavra": "solitária",
@@ -16395,7 +16753,7 @@
     25502
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "O desenho mostra zumbido no ouvido, e a frase fala do som da geladeira"
   },
   {
    "palavra": "sujar",
@@ -16409,7 +16767,7 @@
     39623
    ],
    "proposta": 0,
-   "porque": ""
+   "porque": "Aqui são óculos de natação, e o desenho é de óculos de grau"
   },
   {
    "palavra": "sujo",
@@ -16472,20 +16830,6 @@
    "porque": ""
   },
   {
-   "palavra": "tigre",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 1,
-   "frases": [
-    "O tigre caça outros animais."
-   ],
-   "candidatos": [
-    2590
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
    "palavra": "toca",
    "classe": "substantivo",
    "grupo": 3,
@@ -16495,6 +16839,24 @@
    ],
    "candidatos": [
     7149
+   ],
+   "proposta": 0,
+   "porque": ""
+  },
+  {
+   "palavra": "tomar",
+   "classe": "verbo",
+   "grupo": 3,
+   "usos": 1,
+   "frases": [
+    "O beija-flor toma néctar das flores e também come mosquitinhos."
+   ],
+   "candidatos": [
+    6061,
+    2276,
+    4606,
+    29716,
+    32773
    ],
    "proposta": 0,
    "porque": ""
@@ -16538,20 +16900,6 @@
    "candidatos": [
     11389,
     3225
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "tubarão",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 1,
-   "frases": [
-    "O tubarão come peixes e outros animais do mar."
-   ],
-   "candidatos": [
-    2589
    ],
    "proposta": 0,
    "porque": ""
@@ -16611,21 +16959,7 @@
     5604
    ],
    "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "vestido",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 1,
-   "frases": [
-    "O vestido é de pano."
-   ],
-   "candidatos": [
-    2613
-   ],
-   "proposta": 0,
-   "porque": ""
+   "porque": "A faixa marca o meio do ano, que no Brasil é inverno"
   },
   {
    "palavra": "vida",
@@ -16695,20 +17029,6 @@
    ],
    "candidatos": [
     39508
-   ],
-   "proposta": 0,
-   "porque": ""
-  },
-  {
-   "palavra": "óculo",
-   "classe": "substantivo",
-   "grupo": 3,
-   "usos": 1,
-   "frases": [
-    "Os óculos protegem os olhos da água da piscina."
-   ],
-   "candidatos": [
-    3329
    ],
    "proposta": 0,
    "porque": ""

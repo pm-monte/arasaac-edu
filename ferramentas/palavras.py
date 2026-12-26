@@ -45,6 +45,33 @@ def candidatos(basic: str, text: str, kind: str, cat: dict) -> list:
     return []
 
 
+def formas() -> dict:
+    """dados/formas.tsv: (palavra escrita, classe lida) -> (palavra, classe); "-" é nunca ter imagem."""
+    lines = (HERE / "dados" / "formas.tsv").read_text(encoding="utf8").splitlines()[1:]
+    return {(a, b): (c, d) for a, b, c, d in (line.split("\t") for line in lines)}
+
+
+def acertada(text: str, kind: str, basic: str, cat: dict, forms: dict) -> tuple:
+    """(palavra, classe, pictogramas), com os enganos da análise acertados: as exceções de formas.tsv e, para uma palavra que o
+    ARASAAC só conhece noutra classe, a dele ("tigre" lido como verbo é substantivo; "molhado", adjetivo)."""
+    text, basic = text.lower(), basic.lower()
+    if (text, kind) in forms:
+        word, kind = forms[text, kind]
+        return (word, kind, candidatos(word, word, kind, cat) if word != "-" else [])
+    found = candidatos(basic, text, kind, cat)
+    if not found:
+        for other in ("adjetivo", "substantivo", "verbo"):
+            found = candidatos(text, basic, other, cat)
+            if found:
+                kind, basic = other, basic if candidatos(basic, basic, other, cat) else text
+                break
+    if kind == "adjetivo" and basic.endswith("a"):  # "aberta" e "aberto" são uma palavra só na lista
+        both = candidatos(basic[:-1] + "o", "", kind, cat)
+        if both:
+            return basic[:-1] + "o", kind, list(dict.fromkeys(both + found))
+    return basic, kind, found
+
+
 def expressoes(words: list, cat: dict) -> list:
     """[(de, até)] das expressões do catálogo, de 4 a 2 palavras, que começam e acabam em palavra cheia."""
     low, out, i = [w[0].lower() for w in words], [], 0
@@ -60,7 +87,7 @@ def expressoes(words: list, cat: dict) -> list:
     return out
 
 
-def do_texto(words: list, cat: dict):
+def do_texto(words: list, cat: dict, forms: dict):
     """(palavra, classe, pictogramas) de cada palavra cheia de um texto já separado."""
     held = set()
     for a, b in expressoes(words, cat):
@@ -69,14 +96,13 @@ def do_texto(words: list, cat: dict):
         yield name, "expressão", list(dict.fromkeys(i for i, _ in cat[name]))
     for i, (text, tag, basic, _) in enumerate(words):
         if i not in held and tag in CLASSES and re.search(r"[a-zà-ú]{2}", text.lower()):
-            basic = "energizar" if text.lower() == "energize" else basic
-            yield basic.lower(), CLASSES[tag], candidatos(basic, text, CLASSES[tag], cat)
+            yield acertada(text, CLASSES[tag], "energizar" if text.lower() == "energize" else basic, cat, forms)
 
 
 def main() -> None:
     packs_folder, project, draft, out = sys.argv[1:5]
     cat = catalogo(json.loads((HERE / "dados" / "br.json").read_bytes()))
-    packs = {}
+    packs, forms = {}, formas()
     for path in sorted(glob.glob(packs_folder + "/*.json")):
         pack = json.loads(pathlib.Path(path).read_bytes())
         if "areas" in pack:
@@ -95,9 +121,9 @@ def main() -> None:
 
     found, lacking = {}, collections.Counter()
     for group, text in said:
-        for word, kind, pictures in do_texto(words[text], cat):
+        for word, kind, pictures in do_texto(words[text], cat, forms):
             if not pictures:
-                lacking[f"{word} ({kind})"] += 1
+                lacking[f"{word} ({kind})"] += word != "-"
                 continue
             entry = found.setdefault((word, kind), {"palavra": word, "classe": kind, "grupo": group, "usos": 0, "frases": [],
                                                     "candidatos": pictures, "proposta": 0, "porque": ""})
@@ -107,9 +133,9 @@ def main() -> None:
                 entry["frases"].append(text)
     goals = []
     for code, pack in packs.items():
-        rules = {a["id"]: {w for k in ("name", "rule") for w, _, p in do_texto(words[a[k]], cat) if p} for a in pack["areas"]}
+        rules = {a["id"]: {w for k in ("name", "rule") for w, _, p in do_texto(words[a[k]], cat, forms) if p} for a in pack["areas"]}
         suspects = collections.Counter(w for card in pack["cards"] for k in ("name", "text") if card.get(k)
-                                       for w, c, p in do_texto(words[card[k]], cat)
+                                       for w, c, p in do_texto(words[card[k]], cat, forms)
                                        if p and c in ("substantivo", "adjetivo") and w in rules[card["area"]])
         goals.append({"objetivo": code, "titulo": pack["title"], "instrucao": pack["instruction"],
                       "areas": [a["name"] for a in pack["areas"]], "suspeitas": [w for w, _ in suspects.most_common()]})
