@@ -119,7 +119,7 @@ def test_empacotar():
             (root / name).mkdir()
         (root / "dados/palavras.tsv").write_text("palavra\tclasse\tdisciplina\tpictograma\tquem\tdata\nsol\tsubstantivo\t\t4\tproposta\tx\n"
                                                  "mar\tsubstantivo\t\t5\tAna\tx\nter\tverbo\t\t-\tproposta\tx\n", encoding="utf8")
-        (root / "dados/frases.tsv").write_text("texto\ttrechos\nO sol.\tO sol.=7\n", encoding="utf8")
+        (root / "dados/frases.tsv").write_text("texto\ttrechos\nO sol.\tO=0|sol.=7\n", encoding="utf8")
         for name in ("formas", "objetivos"):
             (root / f"dados/{name}.tsv").write_text("cabeça\n", encoding="utf8")
         (root / "LICENSE").write_text("licença", encoding="utf8")

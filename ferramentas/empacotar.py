@@ -24,7 +24,7 @@ As imagens foram reduzidas para 300 pixels. As tabelas são de https://github.co
 def empacotar(root: pathlib.Path) -> pathlib.Path:
     tables = {name: (root / "dados" / f"{name}.tsv").read_text(encoding="utf8") for name in TABLES}
     rows = [line.split("\t") for line in tables["palavras"].splitlines()[1:]]
-    shown = {row[3] for row in rows if row[3] != "-"} | set(re.findall(r"=(\d+)", tables["frases"]))
+    shown = {row[3] for row in rows if row[3] != "-"} | set(re.findall(r"=([1-9]\d*)", tables["frases"]))
     about = {"versao": datetime.datetime.now().isoformat(timespec="minutes"), "palavras": sum(row[3] != "-" for row in rows), "imagens": len(shown),
              "por_conferir": sum(row[3] != "-" and row[4] == "proposta" for row in rows) + len(tables["frases"].splitlines()) - 1}  # nenhuma frase foi conferida ainda
     out = root / "pacote" / "pictogramas.zip"
