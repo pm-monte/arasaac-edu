@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """python -I ferramentas/testes.py"""
 import importlib.util
+import json
 import pathlib
 import tempfile
 
@@ -61,6 +62,16 @@ def test_juntar():
         j.guardar(table, "h", {"a\tx": "a\tx\t1", "b\tx": "b\tx\t1"})
         j.guardar(table, "h", {"b\tx": "b\tx\t2", "c\ty": "c\ty\t3"})
         assert table.read_text(encoding="utf8") == "h\na\tx\t1\nb\tx\t2\nc\ty\t3\n"
+
+
+def test_conferencias():
+    """Cada palavra tem uma proposta possível ou o motivo de não ter, e a página leva os mesmos dados."""
+    for path in (HERE.parent / "conferencia").glob("*.json"):
+        data = json.loads(path.read_text(encoding="utf8"))
+        for word in data["palavras"]:
+            assert word["proposta"] in word["candidatos"] if word["proposta"] else word["porque"], (path.name, word["palavra"])
+        page = path.with_suffix(".html").read_text(encoding="utf8")
+        assert json.dumps(data, ensure_ascii=False).replace("</", "<\\/") in page, f"{path.name}: a página é antiga"
 
 
 if __name__ == "__main__":

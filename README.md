@@ -14,6 +14,8 @@ baixam depois de instalados.
 
 ## Conferir as palavras
 
+A conferência é para quem trabalha com CAA (professor de AEE, fonoaudiólogo).
+
 1. Abra `conferencia/ciencias_1_5.html` no navegador; não precisa de internet. Escreva o seu nome.
 2. Em cada palavra, toque em CERTA, em NENHUMA ou em outra imagem. As respostas ficam guardadas no navegador.
 3. GUARDAR ARQUIVO baixa as respostas; ABRIR ARQUIVO as leva a outro computador.
