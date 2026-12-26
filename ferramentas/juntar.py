@@ -2,7 +2,7 @@
 """Das respostas da página para as tabelas que o jogo usa: dados/palavras.tsv e dados/objetivos.tsv.
 
     python -I ferramentas/juntar.py <conferencia-....tsv> separoban ciencias         # as respostas de quem conferiu
-    python -I ferramentas/juntar.py conferencia/ciencias_1_5.json separoban ciencias  # as propostas sem dúvida, ainda não conferidas
+    python -I ferramentas/juntar.py conferencia/ciencias_1_5.json separoban ciencias  # as propostas, ainda não conferidas
 """
 import datetime
 import json
@@ -33,9 +33,9 @@ def ler(text: str, pictures: set) -> tuple:
 
 
 def propostas(data: dict, date: str) -> tuple:
-    """(palavras, objetivos) como em ler(): as propostas, "-" onde há dúvida ou nenhuma serve, e as
+    """(palavras, objetivos) como em ler(): as propostas, "-" onde nenhuma serve, e as
     palavras suspeitas de entregar a resposta."""
-    words = {(w["palavra"], w["classe"]): (str(w["proposta"]) if w["proposta"] and not w["porque"] else "-", PROPOSED, date)
+    words = {(w["palavra"], w["classe"]): (str(w["proposta"] or "-"), PROPOSED, date)
              for w in data["palavras"]}
     return words, {(g["objetivo"], ""): (",".join(g["suspeitas"]) or "livre", PROPOSED, date) for g in data["objetivos"]}
 

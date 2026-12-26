@@ -38,6 +38,8 @@ def test_palavras():
     assert p.acertada("molhado", "verbo", "molhado", cat3, {}) == ("molhado", "adjetivo", [2])
     assert p.acertada("molhada", "verbo", "molhada", cat3, {}) == ("molhado", "adjetivo", [2])
     assert p.acertada("tomada", "verbo", "tomar", cat3, {}) == ("tomar", "verbo", [4])
+    earth = p.catalogo([entry(1, 2, "terra"), entry(2, 2, "Terra")])
+    assert p.acertada("Terra", "substantivo", "Terra", earth, p.formas())[0] == "Terra" and p.acertada("terra", "substantivo", "terra", earth, p.formas())[0] == "terra"
     assert p.acertada("tomada", "verbo", "tomar", cat3, p.formas()) == ("tomada", "substantivo", [5])
     words = [["A", "DET", "a", False], ["roupa", "NOUN", "roupa", False], ["seca", "VERB", "secar", False], ["na", "ADP", "na", False],
              ["sala", "NOUN", "sala", False], ["de", "ADP", "de", False], ["aula", "NOUN", "aula", False], ["seca", "ADJ", "seco", False]]
@@ -74,8 +76,8 @@ def test_propostas():
                          {"palavra": "ter", "classe": "verbo", "proposta": 0, "porque": "Não ajuda"}],
             "objetivos": [{"objetivo": "EF01", "suspeitas": ["som", "luz"]}, {"objetivo": "EF02", "suspeitas": []}]}
     words, goals = j.propostas(data, "2026-12-26")
-    assert words == {("sol", "substantivo"): ("4", "proposta", "2026-12-26"), ("luz", "substantivo"): ("-", "proposta", "2026-12-26"),
-                     ("ter", "verbo"): ("-", "proposta", "2026-12-26")}, "com dúvida ou sem imagem boa: só escrita, e o jogo não procura noutra classe"
+    assert words == {("sol", "substantivo"): ("4", "proposta", "2026-12-26"), ("luz", "substantivo"): ("5", "proposta", "2026-12-26"),
+                     ("ter", "verbo"): ("-", "proposta", "2026-12-26")}, "sem imagem boa: só escrita, e o jogo não procura noutra classe"
     assert goals == {("EF01", ""): ("som,luz", "proposta", "2026-12-26"), ("EF02", ""): ("livre", "proposta", "2026-12-26")}
     with tempfile.TemporaryDirectory() as folder:
         table = pathlib.Path(folder, "t.tsv")

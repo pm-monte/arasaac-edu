@@ -54,7 +54,9 @@ def formas() -> dict:
 def acertada(text: str, kind: str, basic: str, cat: dict, forms: dict) -> tuple:
     """(palavra, classe, pictogramas), com os enganos da análise acertados: as exceções de formas.tsv e, para uma palavra que o
     ARASAAC só conhece noutra classe, a dele ("tigre" lido como verbo é substantivo; "molhado", adjetivo)."""
-    text, basic = text.lower(), basic.lower()
+    exact, text, basic = text, text.lower(), basic.lower()
+    if (exact, kind) in forms:  # "Terra", o planeta, não é "terra"
+        text = exact
     if (text, kind) in forms:
         word, kind = forms[text, kind]
         return (word, kind, candidatos(word, word, kind, cat) if word != "-" else [])
