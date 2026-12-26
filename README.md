@@ -9,7 +9,7 @@ baixam depois de instalados.
 - `pictogramas/<número>.png`: a imagem de 500 pixels, tal como o ARASAAC a publica, sem mudança. O número é o do ARASAAC.
 - `dados/br.json`: o catálogo do ARASAAC em português do Brasil (palavras, classe, sentidos), tal como a API o entrega.
 - `dados/formas.tsv`: palavras que a análise lê errado, e como devem ser lidas ("tomada" não é de "tomar").
-- `dados/frases.tsv`: frases inteiras, com o pictograma de cada palavra (`palavra=número`; 0: sem imagem). São dos jogos Montando Frases no Desfile e no Cinema; propostas de Claude, por conferir.
+- `dados/frases.tsv`: frases inteiras, com o pictograma de cada palavra (`palavra=número`; 0: sem imagem). São dos jogos Montando Frases no Desfile, no Cinema e no Museu (neste, uma imagem para a frase inteira); propostas de Claude, por conferir.
 - `conferencia/`: uma página para cada disciplina, para conferir o pictograma de cada palavra.
 - `ferramentas/`: os programas, AGPL-3.0-or-later. `baixar.py` baixa o que falta, devagar.
 
