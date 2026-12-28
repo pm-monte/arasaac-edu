@@ -46,7 +46,9 @@ Por enquanto há só palavras de Ciências do 1º ao 5º ano.
 
 **Um pacote pequeno**, com as tabelas e só as imagens que elas usam, em 300 pixels: baixe
 [pictogramas.zip](https://github.com/pm-monte/arasaac-edu/releases/latest/download/pictogramas.zip). É ele que os jogos
-escolares deste projeto baixam.
+escolares deste projeto baixam. Nele, `palavras.tsv` tem uma coluna a mais, `outros`: os pictogramas do mesmo sentido, para quem lê
+pôr no lugar do da tabela o que reconhece melhor. Um programa os acha pelo código de sentido que o ARASAAC dá a cada pictograma
+(`synsets`, em `dados/br.json`); ninguém os conferiu.
 
 ## Melhorar as escolhas
 

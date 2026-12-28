@@ -123,16 +123,21 @@ def test_empacotar():
         for name in ("formas", "objetivos"):
             (root / f"dados/{name}.tsv").write_text("cabeça\n", encoding="utf8")
         (root / "LICENSE").write_text("licença", encoding="utf8")
-        for number in (4, 5, 6, 7):
+        (root / "dados/br.json").write_text(json.dumps([
+            entry(4, 2, "sol", synsets=["sol-n"]), entry(8, 2, "sol", synsets=["sol-n"]), entry(9, 2, "Sol", synsets=["nota-n"]),
+            entry(10, 2, "estrela", synsets=["sol-n"]), entry(11, 2, "sol", synsets=["sol-n"], violence=True), entry(5, 2, "mar")]), encoding="utf8")
+        for number in range(4, 12):
             Image.new("RGBA", (500, 500), "red").save(root / f"pictogramas/{number}.png")
         out = e.empacotar(root)
         with zipfile.ZipFile(out) as made:
             names = set(made.namelist())
-            assert {n for n in names if n.startswith("img/")} == {"img/4.png", "img/5.png", "img/7.png"}
+            assert {n for n in names if n.startswith("img/")} == {"img/4.png", "img/5.png", "img/7.png", "img/8.png"}, "8 é o outro sol; 9 tem outro sentido"
             assert {"versao.json", "palavras.tsv", "frases.tsv", "formas.tsv", "objetivos.tsv", "LICENSE", "CREDITO.txt"} <= names
             assert Image.open(made.open("img/4.png")).size == (300, 300)
             said = json.loads(made.read("versao.json"))
-            assert (said["palavras"], said["imagens"], said["por_conferir"]) == (2, 3, 2), said  # sol e a frase
+            assert (said["palavras"], said["imagens"], said["por_conferir"]) == (2, 4, 2), said  # sol e a frase
+            words = [line.split("\t") for line in made.read("palavras.tsv").decode("utf8").splitlines()]
+            assert [row[6] for row in words] == ["outros", "8", "", ""], words
 
 
 if __name__ == "__main__":
