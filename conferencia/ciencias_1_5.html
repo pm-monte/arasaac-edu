@@ -53,7 +53,9 @@ label.item input { width: 28px; height: 28px; min-height: 0; }
   </div>
   <p id="aviso" class="nota" role="status"></p>
   <footer>
-    As respostas ficam guardadas neste navegador a cada toque. Para levar a outro computador, ou para entregar, use GUARDAR ARQUIVO.<br>
+    As respostas ficam só neste navegador. Para valerem, um programador precisa gravá-las no repositório: GUARDAR ARQUIVO, depois
+    <code>ferramentas/juntar.py</code>, depois um commit. Os passos estão no <a href="https://github.com/pm-monte/arasaac-edu#melhorar-as-escolhas">README</a>.<br>
+    Para continuar em outro computador: GUARDAR ARQUIVO aqui e ABRIR ARQUIVO lá.<br>
     Teclas: 1 certa · 2 nenhuma · Backspace volta · seta para a direita pula.<br>
     Autor dos pictogramas: Sergio Palao. Origem: ARASAAC (http://www.arasaac.org). Licença: CC (BY-NC-SA). Proprietário: Governo de Aragão (Espanha).
   </footer>
@@ -141,7 +143,7 @@ $("guardar").onclick = () => {
   const linhas = ITENS.filter(i => respostas[chaveDe(i)]).map(i => { const r = respostas[chaveDe(i)]; return [i.tipo, i.chave, i.classe, r.resposta, r.quem, r.data].join("\t"); });
   const a = el("a", { href: URL.createObjectURL(new Blob([["tipo", "chave", "classe", "resposta", "quem", "data"].join("\t") + "\n" + linhas.join("\n") + "\n"], { type: "text/tab-separated-values" })), download: `conferencia-${NOME}.tsv` });
   a.click();
-  $("aviso").textContent = `Arquivo com ${linhas.length} respostas.`;
+  $("aviso").textContent = `Arquivo com ${linhas.length} respostas. Falta gravá-las no repositório, com ferramentas/juntar.py.`;
 };
 $("abrir").onchange = async e => {
   const texto = await e.target.files[0].text(), sabidas = new Set(ITENS.map(chaveDe));
