@@ -98,7 +98,7 @@ function mostrarPalavra(item) {
     el("div", {}, el("span", { className: "palavra", textContent: item.palavra }), " ", el("span", { className: "classe", textContent: `${item.classe} · aparece ${item.usos} vez${item.usos > 1 ? "es" : ""}` })),
     el("div", { className: "dupla" }, quadro, el("div", {}, frases,
       item.porque ? el("p", { className: "nota", textContent: "Claude: " + item.porque }) : "", botoes)));
-  if (outras.length) cartao.append(el("p", { textContent: "OUTRA: toque na imagem melhor" }),
+  if (outras.length) cartao.append(el("p", { textContent: "OUTRA: toque na imagem que diz o mesmo que estas frases" }),
     el("div", { className: "outras" }, ...outras.map(c => el("button", { title: `pictograma ${c}`, onclick: () => responder(item, c) },
       el("img", { src: FOTO(c), alt: `pictograma ${c}`, loading: "lazy" })))));
   return cartao;

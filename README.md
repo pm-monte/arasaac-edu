@@ -1,7 +1,7 @@
 # arasaac-edu
 
-Os 13.947 pictogramas do [ARASAAC](https://arasaac.org), mais uma tabela que diz **qual deles usar para cada palavra** em textos
-escolares em português do Brasil.
+Os 13.947 pictogramas do [ARASAAC](https://arasaac.org), mais uma tabela com **um pictograma para cada palavra** de textos escolares
+em português do Brasil.
 
 ## O problema que isto resolve
 
@@ -14,6 +14,17 @@ que troca palavras por desenhos esbarra logo em perguntas que o catálogo não r
 
 Alguém precisa olhar e escolher. Este repositório guarda essas escolhas em arquivos de texto, para que ninguém tenha de fazê-las
 de novo.
+
+## Quando não usar a tabela
+
+"Água" tem vários desenhos: uma torneira aberta, uma garrafa com um copo. **Eles não são repetidos, e nenhum é "o certo".** Quem se
+comunica por pictogramas escolhe o que combina com o que está pensando: a água da torneira não é a água da garrafa.
+
+- **A pessoa está se expressando** (uma prancha de comunicação, por exemplo): não use a tabela. Mostre todos os desenhos da palavra
+  e deixe a pessoa escolher o dela. Eles estão em `dados/br.json`: são todos os pictogramas que têm a palavra em `keywords`.
+- **A pessoa está lendo um texto que outra escreveu** (a instrução de um jogo, por exemplo): o programa precisa mostrar algum desenho
+  sem perguntar. É para isso que a tabela serve. O desenho dela é um ponto de partida, tirado das frases de onde a palavra veio.
+  Se puder, deixe a pessoa trocá-lo pelo que reconhece melhor.
 
 ## Usar no seu programa
 
@@ -54,8 +65,8 @@ pictogramas mas não programa, faça junto com alguém que cuide dos passos de `
 
 ### Muitas palavras
 
-Há uma página que mostra as palavras uma a uma, com frases de exemplo e as imagens possíveis. Você clica na melhor, e um programa
-grava tudo na tabela. É preciso ter Python 3.12.
+Há uma página que mostra as palavras uma a uma, com frases de exemplo e as imagens possíveis. Você clica na que
+diz o mesmo que aquelas frases, e um programa grava tudo na tabela. É preciso ter Python 3.12.
 
 1. Faça um fork e um clone.
 2. Abra `conferencia/ciencias_1_5.html` no navegador, a partir do clone: ela usa as imagens da pasta ao lado.
